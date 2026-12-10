@@ -6,6 +6,7 @@ data/
 七上教材_空白模板.json
 tmp-wikt/
 promo-images/
+katong/
 
 # 依赖与构建产物
 node_modules/

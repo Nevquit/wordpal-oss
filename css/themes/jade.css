@@ -96,7 +96,7 @@ html[data-theme="jade"] .btn-success { background: var(--jade); color: var(--whi
 html[data-theme="jade"] .mascot-svg-classic { display: none; }
 html[data-theme="jade"] .mascot-svg-jade { display: block; }
 
-/* ---------- 默写输入区：按 katong/wordpal_redesign.html 还原 ---------- */
+/* ---------- 默写输入区：大字号居中 + 渐变下划线展开 ---------- */
 /* 大字号居中输入 + 渐变下划线，聚焦时由 .4 展开到 1；保留逐词判分颜色。 */
 /* 行距拉大：工具栏绝对定位左上角，书写区与顶部拉开（静态图确认）。 */
 html[data-theme="jade"] .dict-writing { max-width: 560px; margin: 74px auto 8px; justify-content: center; min-height: 76px; }

@@ -3,7 +3,7 @@
  * 契约：
  *  1) 侧栏可折叠/展开，状态本地持久化；切换只改 root class，不重绘整页、不改路由；
  *     移动端侧栏本就不渲染，折叠按钮不进底栏。
- *  2) 青玉令牌按 katong/wordpal_redesign.html 校正（--brand #4FB89E / --brand-deep #3A9C85）；
+ *  2) 青玉令牌保持既定取值（--brand #4FB89E / --brand-deep #3A9C85）；
  *     整体背景三层渐变；默写输入区大字号居中 + 渐变下划线聚焦展开；
  *     保留逐词判分结构（dict-line.correct/.wrong），只换视觉不删功能。
  * 运行：node tests/sidebar-collapse-input.test.js

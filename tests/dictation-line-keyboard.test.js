@@ -1,6 +1,6 @@
 /*
  * 默写横线对齐 + 键盘统一与收起单测（Node + vm，静态断言 + DOM 交互）。
- * 参考 katong/wordpal_redesign.html：单一居中横线、统一尺寸按键、键盘可显示/收起。
+ * 契约：单一居中横线、统一尺寸按键、键盘可显示/收起。
  * 运行：node tests/dictation-line-keyboard.test.js
  */
 const fs = require('fs');
