@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<!-- 静态资源版本：20261209e -->
+<title>站外学习市场 · 词伴 WordPal</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --paper:#f4ecdd; --paper-2:#fbf6ec; --card:#fffdf9;
+  --ink:#2b2520; --ink-soft:#6a5e50; --ink-faint:#9c9080;
+  --cinnabar:#b23a2e; --cinnabar-dark:#8c2a20;
+  --gold:#bf8f2e; --gold-soft:#e6cc86; --jade:#2f6f5f;
+  --line:#e8dcc6; --line-strong:#dccaa8;
+  --shadow:0 14px 34px -16px rgba(70,45,20,.35); --radius:16px;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased;
+  background:radial-gradient(circle at 12% 8%,rgba(191,143,46,.07),transparent 40%),
+    radial-gradient(circle at 88% 20%,rgba(178,58,46,.05),transparent 38%),var(--paper);
+  min-height:100vh}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(251,246,236,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand .seal{width:38px;height:38px;border-radius:8px;display:grid;place-items:center;
+  background:linear-gradient(160deg,#c8433a,#9a2b22);color:#fff5e9;font-family:var(--serif);
+  font-weight:700;font-size:18px;box-shadow:0 6px 16px -6px rgba(140,42,32,.7)}
+.brand b{font-family:var(--serif);font-size:1.05rem;letter-spacing:.06em}
+.brand small{color:var(--ink-faint);font-weight:400;margin-left:6px}
+.back-link{color:var(--jade);text-decoration:none;font-size:.9rem;font-weight:600;
+  padding:8px 14px;border:1px solid var(--line-strong);border-radius:999px;background:var(--card)}
+.back-link:hover{color:var(--cinnabar);border-color:var(--cinnabar)}
+.hero{position:relative;overflow:hidden;color:#f4ecdd;text-align:center;padding:56px 0 46px;
+  background:radial-gradient(circle at 18% 12%,rgba(191,143,46,.22),transparent 46%),
+    radial-gradient(circle at 82% 26%,rgba(178,58,46,.22),transparent 42%),
+    linear-gradient(160deg,#241d18,#1b1511 58%,#231710)}
+.hero::before{content:"外";position:absolute;font-family:var(--serif);font-size:clamp(200px,38vw,420px);
+  font-weight:700;color:rgba(230,204,134,.05);right:-2%;top:50%;transform:translateY(-50%);
+  line-height:1;pointer-events:none;user-select:none}
+.hero .inner{position:relative;z-index:2}
+.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(2.2rem,6vw,3.6rem);
+  letter-spacing:.12em;line-height:1.1;margin-bottom:.3em;
+  background:linear-gradient(180deg,#f7ecd2,#e6cc86 55%,#c79a3e);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{font-family:var(--serif);font-size:1.05rem;letter-spacing:.34em;color:#e6cc86;margin-bottom:14px;text-indent:.34em}
+.hero .meta{font-size:.86rem;letter-spacing:.1em;color:rgba(244,236,221,.62)}
+.shelf{padding:48px 0 30px}
+.shelf-head{display:flex;align-items:baseline;gap:12px;margin-bottom:22px}
+.shelf-head h2{font-family:var(--serif);font-size:1.5rem;font-weight:800;letter-spacing:.05em}
+.shelf-head span{font-size:.82rem;color:var(--ink-faint)}
+.subject{margin-bottom:34px}
+.subject-title{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.subject-title .dot{width:8px;height:8px;border-radius:50%;background:var(--cinnabar)}
+.subject-title h3{font-family:var(--serif);font-size:1.2rem;font-weight:800;letter-spacing:.06em}
+.subject-title .count{font-size:.78rem;color:var(--ink-faint)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+.book{position:relative;display:block;width:100%;text-align:left;cursor:pointer;color:inherit;
+  font-family:inherit;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 20px 20px;box-shadow:var(--shadow);transition:transform .2s ease,border-color .2s ease;overflow:hidden}
+.book:hover{transform:translateY(-4px);border-color:var(--gold)}
+.book::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;
+  background:linear-gradient(180deg,var(--gold),var(--cinnabar))}
+.book .url{display:inline-block;font-size:.72rem;letter-spacing:.02em;color:var(--jade);
+  border:1px solid rgba(47,111,95,.3);border-radius:999px;padding:2px 10px;margin-bottom:12px;
+  max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.book h4{font-family:var(--serif);font-size:1.15rem;font-weight:800;margin-bottom:8px;line-height:1.35}
+.book p{font-size:.86rem;color:var(--ink-soft);margin-bottom:14px;min-height:2.6em}
+.book .go{display:inline-flex;align-items:center;gap:6px;font-size:.84rem;font-weight:700;color:var(--cinnabar)}
+.book .go::after{content:"↗";transition:transform .2s ease}
+.book:hover .go::after{transform:translate(2px,-2px)}
+.empty{padding:40px;text-align:center;color:var(--ink-faint);border:1px dashed var(--line-strong);border-radius:var(--radius)}
+/* 风险确认弹层 */
+.modal-mask{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;
+  background:rgba(27,21,17,.55);padding:20px}
+.modal-mask.show{display:flex}
+.modal{background:var(--card);border:1px solid var(--line-strong);border-radius:var(--radius);
+  max-width:440px;width:100%;padding:28px 26px;box-shadow:0 24px 60px -20px rgba(0,0,0,.5)}
+.modal .risk-icon{font-size:1.6rem;margin-bottom:10px}
+.modal h3{font-family:var(--serif);font-size:1.3rem;margin-bottom:10px}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin-bottom:8px}
+.modal .target{font-size:.82rem;color:var(--jade);word-break:break-all;
+  background:var(--paper-2);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:12px 0}
+.modal .row{display:flex;gap:10px;justify-content:flex-end;margin-top:18px}
+.modal button{font-family:inherit;font-size:.9rem;font-weight:700;padding:9px 18px;border-radius:999px;cursor:pointer}
+.btn-cancel{border:1px solid var(--line-strong);background:var(--paper-2);color:var(--ink-soft)}
+.btn-go{border:1px solid var(--cinnabar);background:var(--cinnabar);color:#fff}
+footer{padding:40px 0 56px;text-align:center;color:var(--ink-faint);font-size:.82rem}
+footer .f-seal{font-family:var(--serif);letter-spacing:.2em;color:var(--gold);margin-bottom:8px}
+@media (max-width:640px){
+  .hero{padding:44px 0 38px}
+  .shelf{padding:36px 0 20px}
+  .grid{grid-template-columns:1fr}
+  .brand small{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="/">
+    <span class="seal">外</span>
+    <b>站外学习市场<small>词伴 · WordPal</small></b>
+  </a>
+  <a class="back-link" href="/">← 返回词伴</a>
+</div></header>
+
+<section class="hero"><div class="inner wrap">
+  <h1>站外学习市场</h1>
+  <div class="sub">优质资源 · 一站直达</div>
+  <div class="meta">按学科收录的外部学习网站，点击前请留意风险提示</div>
+</div></section>
+
+<main class="wrap">
+  <section class="shelf">
+    <div class="shelf-head">
+      <h2>资源一览</h2>
+      <span>按学科分类整理</span>
+    </div>
+    <div id="link-grid" class="link-grid"><div class="empty">正在加载资源…</div></div>
+  </section>
+</main>
+
+<div id="risk-modal" class="modal-mask" role="dialog" aria-modal="true" aria-labelledby="risk-title">
+  <div class="modal">
+    <div class="risk-icon">⚠️</div>
+    <h3 id="risk-title">即将离开词伴</h3>
+    <p>你将访问以下第三方网站。该网站由第三方独立运营，内容、隐私与安全均由对方负责，词伴不对其承担责任。</p>
+    <div id="risk-target" class="target"></div>
+    <p class="muted">请确认你信任该网站后再继续，建议不要在陌生站点输入账号密码等敏感信息。</p>
+    <div class="row">
+      <button type="button" class="btn-cancel" id="risk-cancel">取消</button>
+      <button type="button" class="btn-go" id="risk-confirm">仍要访问</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="f-seal">— 广览博取 · 学无止境 —</div>
+  <p>站外学习市场 · 词伴 WordPal · 外部资源与本站无关，请自行甄别。</p>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+  var API_BASE = (function () {
+    try {
+      var cfg = JSON.parse((window.localStorage || {}).getItem ? window.localStorage.getItem('wordpal_api_config_v1') : 'null');
+      if (cfg && cfg.baseUrl) return String(cfg.baseUrl).replace(/\/+$/, '');
+    } catch (e) {}
+    try {
+      var host = window.location && String(window.location.hostname || '').toLowerCase();
+      if (host && host !== 'localhost' && host !== '127.0.0.1') return '/api/v1';
+    } catch (e) {}
+    return 'http://localhost:8080/api/v1';
+  })();
+
+  var pending = null;
+  var modal = document.getElementById('risk-modal');
+  var targetEl = document.getElementById('risk-target');
+  var grid = document.getElementById('link-grid');
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function safeUrl(url) {
+    try {
+      var u = new URL(String(url), window.location.href);
+      return (u.protocol === 'http:' || u.protocol === 'https:') ? u.href : '';
+    } catch (e) { return ''; }
+  }
+  function hostOf(url) {
+    try { return new URL(url).hostname; } catch (e) { return String(url).slice(0, 40); }
+  }
+
+  function render(groups) {
+    if (!groups || !groups.length) {
+      grid.innerHTML = '<div class="empty">站外资源正在整理中，敬请期待。</div>';
+      return;
+    }
+    var html = '';
+    groups.forEach(function (g) {
+      var items = (g.items || []).filter(function (i) { return !!safeUrl(i.url); });
+      if (!items.length) return;
+      html += '<section class="subject"><div class="subject-title"><span class="dot"></span>' +
+        '<h3>' + esc(g.subject) + '</h3><span class="count">' + items.length + ' 个资源</span></div><div class="grid">';
+      items.forEach(function (item) {
+        var url = safeUrl(item.url);
+        html += '<button type="button" class="book" data-action="open" data-url="' + esc(url) +
+          '" data-title="' + esc(item.title) + '">' +
+          '<span class="url">' + esc(hostOf(url)) + '</span>' +
+          '<h4>' + esc(item.title) + '</h4>' +
+          '<p>' + esc(item.description || '点击进入外部网站查看详细内容。') + '</p>' +
+          '<span class="go">前往外部网站</span></button>';
+      });
+      html += '</div></section>';
+    });
+    grid.innerHTML = html || '<div class="empty">站外资源正在整理中，敬请期待。</div>';
+    grid.querySelectorAll('[data-action="open"]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        openLink(btn.getAttribute('data-url'), btn.getAttribute('data-title'));
+      });
+    });
+  }
+
+  function openLink(url, title) {
+    var safe = safeUrl(url);
+    if (!safe) return;
+    pending = { url: safe, title: title || '外部网站' };
+    targetEl.textContent = pending.title + '  —  ' + safe;
+    modal.classList.add('show');
+  }
+  function closeModal() { modal.classList.remove('show'); pending = null; }
+  function confirmOpen() {
+    if (!pending) return;
+    var url = pending.url;
+    closeModal();
+    window.open(url, '_blank', 'noopener,noreferrer');
+  }
+
+  async function load() {
+    try {
+      var res = await fetch(API_BASE + '/market', { headers: { 'Accept': 'application/json' } });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      var body = await res.json();
+      var data = (body && body.data) || body || {};
+      render(data.groups || []);
+    } catch (e) {
+      grid.innerHTML = '<div class="empty">资源加载失败，请检查网络后刷新页面重试。</div>';
+    }
+  }
+
+  var cancelBtn = document.getElementById('risk-cancel');
+  var confirmBtn = document.getElementById('risk-confirm');
+  if (cancelBtn) cancelBtn.addEventListener('click', closeModal);
+  if (confirmBtn) confirmBtn.addEventListener('click', confirmOpen);
+  if (modal) modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+
+  window.MarketPage = { load: load, render: render, openLink: openLink, confirmOpen: confirmOpen, closeModal: closeModal, safeUrl: safeUrl };
+
+  load();
+})();
+</script>
+</body>
+</html>

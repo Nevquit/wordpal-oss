@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>《西游记》知识点考点总结 · 七年级上册语文</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --paper:#f4ecdd;
+  --paper-2:#fbf6ec;
+  --card:#fffdf9;
+  --ink:#2b2520;
+  --ink-soft:#6a5e50;
+  --ink-faint:#9c9080;
+  --cinnabar:#b23a2e;
+  --cinnabar-dark:#8c2a20;
+  --gold:#bf8f2e;
+  --gold-soft:#e6cc86;
+  --jade:#2f6f5f;
+  --indigo:#33556e;
+  --line:#e8dcc6;
+  --line-strong:#dccaa8;
+  --shadow:0 14px 34px -16px rgba(70,45,20,.35);
+  --radius:16px;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;
+}
+html{scroll-behavior:smooth}
+[id^="arc-"]{scroll-margin-top:72px}
+section[id]{scroll-margin-top:72px}
+body{
+  font-family:var(--sans);
+  color:var(--ink);
+  background:
+    radial-gradient(circle at 12% 8%,rgba(191,143,46,.07),transparent 40%),
+    radial-gradient(circle at 88% 20%,rgba(178,58,46,.05),transparent 38%),
+    var(--paper);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+
+/* progress */
+.progress-bar{position:fixed;top:0;left:0;height:3px;width:0;z-index:100;
+  background:linear-gradient(90deg,var(--gold),var(--cinnabar));transition:width .1s linear}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;color:#f4ecdd;
+  background:
+    radial-gradient(circle at 18% 12%,rgba(191,143,46,.22),transparent 46%),
+    radial-gradient(circle at 82% 26%,rgba(178,58,46,.22),transparent 42%),
+    radial-gradient(circle at 50% 120%,rgba(191,143,46,.12),transparent 55%),
+    linear-gradient(160deg,#241d18,#1b1511 58%,#231710);
+  padding:74px 0 60px;text-align:center}
+.hero::before{content:"西";position:absolute;font-family:var(--serif);
+  font-size:clamp(220px,40vw,460px);font-weight:700;color:rgba(230,204,134,.045);
+  right:-2%;top:50%;transform:translateY(-50%);line-height:1;pointer-events:none;user-select:none}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.015) 0 1px,transparent 1px 3px)}
+.hero .inner{position:relative;z-index:2}
+.seal{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;
+  width:66px;height:66px;margin:0 auto 18px;border-radius:10px;
+  background:linear-gradient(160deg,#c8433a,#9a2b22);color:#fff5e9;
+  font-family:var(--serif);font-weight:700;font-size:21px;line-height:1.05;letter-spacing:1px;
+  box-shadow:0 8px 22px -6px rgba(0,0,0,.6),inset 0 0 0 2px rgba(255,240,225,.35);
+  transform:rotate(-4deg)}
+.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(2.9rem,7.5vw,5rem);
+  letter-spacing:.14em;line-height:1.05;margin-bottom:.35em;
+  background:linear-gradient(180deg,#f7ecd2,#e6cc86 55%,#c79a3e);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  text-shadow:0 2px 30px rgba(230,204,134,.18)}
+.hero .sub{font-family:var(--serif);font-size:clamp(1.05rem,2.4vw,1.5rem);
+  letter-spacing:.42em;color:#e6cc86;margin-bottom:8px;text-indent:.42em}
+.hero .meta{font-size:.92rem;letter-spacing:.22em;color:rgba(244,236,221,.62);text-indent:.22em}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px 12px;justify-content:center;margin-top:30px}
+.hero-facts span{font-size:.82rem;letter-spacing:.05em;padding:7px 15px;border-radius:999px;
+  color:#f0e2c4;background:rgba(255,247,230,.06);border:1px solid rgba(230,204,134,.28)}
+.hero-facts span b{color:#e6cc86;font-weight:600}
+.ornament{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:34px;color:var(--gold-soft)}
+.ornament i{display:block;width:60px;height:1px;background:linear-gradient(90deg,transparent,var(--gold-soft))}
+.ornament i:last-child{background:linear-gradient(90deg,var(--gold-soft),transparent)}
+.ornament em{width:8px;height:8px;background:var(--gold-soft);transform:rotate(45deg)}
+
+/* NAV */
+.topnav{position:sticky;top:0;z-index:50;background:rgba(251,246,236,.9);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topnav .wrap{display:flex;gap:6px;overflow-x:auto;padding:0 22px;scrollbar-width:none}
+.topnav .wrap::-webkit-scrollbar{display:none}
+.topnav a{flex:0 0 auto;padding:15px 16px;font-size:.9rem;letter-spacing:.08em;
+  color:var(--ink-soft);text-decoration:none;border-bottom:2px solid transparent;transition:.2s}
+.topnav a:hover{color:var(--cinnabar)}
+.topnav a.active{color:var(--cinnabar);border-bottom-color:var(--cinnabar);font-weight:600}
+.topnav a.wp-back{color:var(--jade);font-weight:600}
+.topnav a.wp-back::before{content:""}
+
+/* SECTION */
+.section{padding:64px 0 12px}
+.sec-head{display:flex;align-items:center;gap:16px;margin-bottom:34px}
+.sec-mark{flex:0 0 auto;width:44px;height:44px;border-radius:9px;display:grid;place-items:center;
+  font-family:var(--serif);font-weight:700;font-size:20px;color:#fff5e9;
+  background:linear-gradient(160deg,#c8433a,#9a2b22);
+  box-shadow:0 6px 16px -6px rgba(140,42,32,.7)}
+.sec-head h2{font-family:var(--serif);font-size:clamp(1.5rem,3.4vw,2.05rem);font-weight:800;
+  letter-spacing:.06em;color:var(--ink);line-height:1.2}
+.sec-head .en{display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.28em;
+  color:var(--ink-faint);font-weight:500;margin-top:3px}
+.sec-line{flex:1;height:1px;background:linear-gradient(90deg,var(--line-strong),transparent)}
+
+/* info grid (author/work) */
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.info-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 26px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.info-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+  background:linear-gradient(180deg,var(--gold),var(--cinnabar))}
+.info-card h3{font-family:var(--serif);font-size:1.12rem;letter-spacing:.05em;margin-bottom:10px;color:var(--cinnabar-dark)}
+.info-card p{font-size:.95rem;color:var(--ink-soft);line-height:1.9}
+.info-card p+p{margin-top:10px}
+.info-card .key{color:var(--cinnabar);font-weight:600;background:linear-gradient(transparent 62%,rgba(230,204,134,.55) 62%);padding:0 1px}
+.fact-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.fact-row span{font-size:.8rem;padding:4px 12px;border-radius:999px;color:var(--jade);
+  background:rgba(47,111,95,.08);border:1px solid rgba(47,111,95,.2)}
+
+/* quote block */
+.quote{background:linear-gradient(160deg,rgba(255,253,249,.9),rgba(251,246,236,.9));
+  border:1px solid var(--line);border-left:5px solid var(--cinnabar);
+  border-radius:14px;padding:26px 30px;box-shadow:var(--shadow);margin-top:18px}
+.quote p{font-family:var(--serif);font-size:1.02rem;color:#3d342b;line-height:2}
+.quote .hl{color:var(--cinnabar);font-weight:600}
+
+/* CHARACTER CARD */
+.char-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);margin-bottom:26px;overflow:hidden}
+.char-head{display:flex;align-items:center;gap:16px;padding:22px 28px 18px;border-bottom:1px dashed var(--line-strong)}
+.char-badge{flex:0 0 auto;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;
+  font-family:var(--serif);font-weight:700;font-size:24px;color:#fff5e9;box-shadow:0 6px 16px -8px rgba(0,0,0,.5)}
+.char-title{flex:1}
+.char-title h3{font-family:var(--serif);font-size:1.5rem;font-weight:800;letter-spacing:.08em;line-height:1.1}
+.char-title p{font-size:.82rem;letter-spacing:.14em;color:var(--ink-faint);margin-top:4px}
+.char-body{padding:8px 28px 26px}
+.char-body h4{display:flex;align-items:center;gap:9px;font-family:var(--serif);
+  font-size:1.02rem;color:var(--cinnabar-dark);letter-spacing:.04em;margin:22px 0 12px}
+.char-body h4::before{content:"";width:6px;height:6px;background:var(--cinnabar);transform:rotate(45deg)}
+.char-body h4:first-child{margin-top:18px}
+
+/* alias flow */
+.alias-flow{display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+.alias-flow .chip{font-size:.86rem;padding:6px 12px;border-radius:8px;background:rgba(178,58,46,.06);
+  color:var(--cinnabar-dark);border:1px solid rgba(178,58,46,.16);white-space:nowrap}
+.alias-flow .arrow{color:var(--ink-faint);font-size:.9rem;font-weight:600}
+
+/* traits */
+.trait-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.trait{border-radius:12px;padding:16px 18px;border:1px solid}
+.trait.pos{background:rgba(47,111,95,.055);border-color:rgba(47,111,95,.2)}
+.trait.neg{background:rgba(191,143,46,.07);border-color:rgba(191,143,46,.26)}
+.trait .tag{display:inline-flex;align-items:center;gap:6px;font-size:.82rem;font-weight:700;
+  letter-spacing:.05em;margin-bottom:8px}
+.trait.pos .tag{color:var(--jade)}
+.trait.neg .tag{color:#9a6b12}
+.trait p{font-size:.92rem;color:var(--ink-soft);line-height:1.85}
+.trait .q{color:var(--cinnabar);font-weight:600}
+
+/* plot list */
+.plot-list{list-style:none;display:grid;gap:9px}
+.plot-list li{position:relative;padding-left:20px;font-size:.93rem;color:var(--ink-soft);line-height:1.85}
+.plot-list li::before{content:"";position:absolute;left:2px;top:.65em;width:7px;height:7px;border-radius:50%;
+  background:var(--gold);box-shadow:0 0 0 3px rgba(191,143,46,.14)}
+.plot-list li b{color:var(--cinnabar-dark);font-weight:600}
+.plot-list li .desc{display:block;color:var(--ink-soft);margin-top:2px}
+
+/* ARC block */
+.arc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);margin-bottom:20px;overflow:hidden}
+.arc-head{display:flex;align-items:center;gap:14px;padding:18px 24px;
+  border-bottom:1px solid var(--line);background:linear-gradient(180deg,rgba(251,246,236,.7),transparent)}
+.range-chip{flex:0 0 auto;font-size:.78rem;font-weight:600;letter-spacing:.04em;color:#fff5e9;
+  padding:5px 12px;border-radius:8px;background:linear-gradient(160deg,#bf8f2e,#9a6b12);white-space:nowrap}
+.arc-head h3{font-family:var(--serif);font-size:1.08rem;font-weight:700;letter-spacing:.03em;color:var(--ink);line-height:1.35}
+.arc-body{padding:6px 24px 18px}
+
+/* chapter accordion */
+.chapter{border-bottom:1px dashed var(--line)}
+.chapter:last-child{border-bottom:0}
+.chapter summary{list-style:none;cursor:pointer;padding:13px 4px 13px 26px;position:relative;
+  font-size:.94rem;line-height:1.6;color:var(--ink);transition:.15s}
+.chapter summary::-webkit-details-marker{display:none}
+.chapter summary::before{content:"+";position:absolute;left:2px;top:12px;width:18px;height:18px;
+  display:grid;place-items:center;font-size:.9rem;font-weight:700;color:var(--cinnabar);
+  border:1px solid rgba(178,58,46,.35);border-radius:5px;line-height:1}
+.chapter[open] summary::before{content:"\2212"}
+.chapter summary:hover{color:var(--cinnabar)}
+.chapter summary .ch-no{font-family:var(--serif);font-weight:700;color:var(--cinnabar-dark);margin-right:8px}
+.chapter .content{padding:2px 4px 16px 26px;font-size:.92rem;color:var(--ink-soft);line-height:1.92;animation:fade .25s ease}
+.chapter .content .hl{color:var(--cinnabar);font-weight:600}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* controls */
+.arc-controls{display:flex;gap:10px;justify-content:flex-end;margin-bottom:20px;flex-wrap:wrap}
+.arc-controls button{font-family:var(--sans);font-size:.82rem;letter-spacing:.05em;cursor:pointer;
+  padding:8px 16px;border-radius:9px;border:1px solid var(--line-strong);background:var(--card);
+  color:var(--ink-soft);transition:.18s}
+.arc-controls button:hover{color:var(--cinnabar);border-color:var(--cinnabar);transform:translateY(-1px)}
+
+/* legend / note */
+.note{display:flex;gap:12px;align-items:flex-start;margin-top:26px;padding:16px 20px;
+  border-radius:12px;background:rgba(191,143,46,.07);border:1px dashed rgba(191,143,46,.4)}
+.note .ico{flex:0 0 auto;font-size:1.1rem}
+.note p{font-size:.88rem;color:#7a5a1c;line-height:1.8}
+
+/* footer */
+footer{margin-top:70px;padding:40px 0 46px;border-top:1px solid var(--line);
+  background:linear-gradient(180deg,transparent,rgba(232,220,198,.35));text-align:center}
+footer .f-seal{font-family:var(--serif);color:var(--cinnabar);font-size:1.1rem;letter-spacing:.2em;margin-bottom:8px}
+footer p{font-size:.8rem;color:var(--ink-faint);letter-spacing:.06em;line-height:1.9}
+
+/* back to top */
+.to-top{position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line-strong);background:var(--card);color:var(--cinnabar);
+  font-size:1.15rem;cursor:pointer;display:grid;place-items:center;opacity:0;pointer-events:none;
+  transition:.25s;box-shadow:var(--shadow);z-index:60}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--cinnabar);color:#fff5e9;transform:translateY(-3px)}
+
+/* ---------- 应考专题 ---------- */
+.exam-tip{margin-top:16px;padding:18px 22px;border-radius:12px;
+  background:rgba(47,111,95,.07);border:1px solid rgba(47,111,95,.22)}
+.exam-tip b{color:var(--jade);font-weight:700;letter-spacing:.04em}
+.exam-tip p{font-size:.94rem;color:var(--ink-soft);line-height:1.9;margin-top:6px}
+.exam-tip .ans{color:var(--cinnabar-dark);font-weight:600}
+
+.special-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);margin-bottom:24px;overflow:hidden}
+.special-card>.sc-head{display:flex;align-items:center;gap:13px;padding:18px 24px;
+  border-bottom:1px solid var(--line);background:linear-gradient(180deg,rgba(251,246,236,.7),transparent)}
+.special-card>.sc-head .num{flex:0 0 auto;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;
+  font-family:var(--serif);font-weight:700;font-size:15px;color:#fff5e9;
+  background:linear-gradient(160deg,#bf8f2e,#9a6b12)}
+.special-card>.sc-head h3{font-family:var(--serif);font-size:1.12rem;font-weight:700;letter-spacing:.05em}
+.special-card>.sc-head .en{font-size:.68rem;letter-spacing:.2em;color:var(--ink-faint);margin-left:auto}
+.sc-body{padding:8px 24px 22px}
+
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table.data{width:100%;border-collapse:collapse;font-size:.89rem;min-width:600px}
+table.data th,table.data td{padding:11px 12px;text-align:left;border-bottom:1px solid var(--line);
+  vertical-align:top;line-height:1.65}
+table.data th{font-family:var(--serif);font-size:.88rem;color:#fff5e9;letter-spacing:.06em;
+  background:linear-gradient(160deg,#b8813a,#8c5f16);white-space:nowrap}
+table.data td{color:var(--ink-soft)}
+table.data td:first-child{color:var(--cinnabar-dark);font-weight:600;white-space:nowrap}
+table.data td .hl{color:var(--cinnabar);font-weight:600}
+table.data tr:nth-child(even) td{background:rgba(232,220,198,.16)}
+table.data tr:last-child td{border-bottom:0}
+@media(max-width:720px){.sc-body{padding:6px 14px 18px}}
+
+.growth{display:grid;gap:0}
+.growth-item{display:grid;grid-template-columns:112px 1fr;gap:16px;position:relative;padding:12px 0}
+.growth-item::before{content:"";position:absolute;left:121px;top:0;bottom:0;width:1px;background:var(--line-strong)}
+.growth-item:first-child::before{top:20px}
+.growth-item:last-child::before{bottom:calc(100% - 20px)}
+.growth-item .stage{position:relative;font-family:var(--serif);font-size:.9rem;font-weight:700;
+  color:var(--cinnabar-dark);line-height:1.5;padding-left:16px}
+.growth-item .stage::before{content:"";position:absolute;left:5px;top:7px;width:9px;height:9px;
+  border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(191,143,46,.16)}
+.growth-item .detail{font-size:.9rem;color:var(--ink-soft);line-height:1.8}
+.growth-item .detail b{color:var(--ink);font-weight:600}
+.growth-item .detail .ep{color:var(--cinnabar);font-weight:600}
+@media(max-width:720px){.growth-item{grid-template-columns:1fr;gap:4px}.growth-item::before{display:none}
+  .growth-item .stage{padding-left:0}.growth-item .stage::before{display:none}}
+
+.three-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.three-item{border:1px solid var(--line);border-radius:12px;padding:15px 17px;
+  background:linear-gradient(160deg,rgba(255,253,249,.9),rgba(251,246,236,.7))}
+.three-item h4{font-family:var(--serif);font-size:1rem;color:var(--cinnabar-dark);margin-bottom:7px;letter-spacing:.03em}
+.three-item h4 span{font-size:.72rem;color:var(--ink-faint);font-family:var(--sans);margin-left:6px}
+.three-item p{font-size:.88rem;color:var(--ink-soft);line-height:1.8}
+.three-item p b{color:var(--ink);font-weight:600}
+
+.jump-row{display:flex;align-items:center;gap:10px;margin-bottom:20px;flex-wrap:wrap}
+.jump-row label{font-size:.84rem;color:var(--ink-soft);letter-spacing:.04em}
+.jump-row select{font-family:var(--sans);font-size:.85rem;color:var(--ink);padding:8px 12px;
+  border:1px solid var(--line-strong);border-radius:9px;background:var(--card);cursor:pointer;max-width:100%}
+
+@media(max-width:720px){
+  .trait-grid{grid-template-columns:1fr}
+  .char-head,.char-body,.arc-head,.arc-body{padding-left:18px;padding-right:18px}
+  .hero{padding:56px 0 44px}
+  .section{padding:48px 0 8px}
+}
+@media print{
+  .topnav,.to-top,.progress-bar,.arc-controls{display:none}
+  body{background:#fff}
+  .arc,.char-card,.info-card{box-shadow:none;break-inside:avoid}
+  .chapter .content{display:block!important}
+}
+</style>
+</head>
+<body>
+<div class="progress-bar" id="progress"></div>
+
+<header class="hero">
+  <div class="inner wrap">
+    <div class="seal">西<br>游</div>
+    <h1>西游记</h1>
+    <div class="sub">知识点 · 考点总结</div>
+    <div class="meta">七年级上册语文 · 名著导读</div>
+    <div class="hero-facts">
+      <span>作者 <b>吴承恩</b></span>
+      <span>朝代 <b>明代</b></span>
+      <span>体裁 <b>章回体神话小说</b></span>
+      <span>全书 <b>100 回</b></span>
+      <span>历经 <b>九九八十一难</b></span>
+    </div>
+    <div class="ornament"><i></i><em></em><i></i></div>
+  </div>
+</header>
+
+<nav class="topnav" id="topnav">
+  <div class="wrap">
+    <a href="/chinese/" class="wp-back">← 语文栏目</a>
+    <a href="#author">作者与作品</a>
+    <a href="#theme">主题思想</a>
+    <a href="#characters">主要人物</a>
+    <a href="#exam">应考专题</a>
+    <a href="#plot">故事情节</a>
+  </div>
+</nav>
+
+<main>
+<!-- 作者与作品 -->
+<section class="section" id="author">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-mark">壹</div>
+      <h2>作者与作品<span class="en">AUTHOR &amp; WORK</span></h2>
+      <div class="sec-line"></div>
+    </div>
+
+    <div class="info-grid">
+      <article class="info-card">
+        <h3>作者介绍</h3>
+        <p><span class="key">吴承恩</span>（约 1500 年—1582 年），字<span class="key">汝忠</span>，号<span class="key">射阳山人</span>，淮安府山阳县（今江苏省淮安市淮安区）人，中国<span class="key">明代</span>杰出的小说家。</p>
+        <p>他自幼敏慧、博览群书，尤爱神仙鬼怪、狐妖猴精之类的故事。科场屡遭挫折、官场失意、生活困顿，加深了他对封建科举制度与黑暗社会现实的认识。晚年绝意仕进、闭门著述，运用志怪小说的形式表达内心的不满与愤懑。</p>
+        <div class="fact-row"><span>字汝忠</span><span>号射阳山人</span><span>明代小说家</span></div>
+      </article>
+
+      <article class="info-card">
+        <h3>作品简介</h3>
+        <p><b>①</b>《西游记》是<span class="key">长篇章回体神话小说</span>，是神话小说中成就最高、最受喜爱的作品。它以唐贞观年间玄奘远出西域取经的历史事件为影子，《大唐西域记》《大唐慈恩寺法师传》均有详细记载；唐僧取经故事经民间文艺演出成为素材，现存版本据明代万历年间金陵世德堂本整理加工而成。</p>
+        <p><b>②</b> 作者是<span class="key">吴承恩</span>，字汝忠，号射阳山人，明代人。</p>
+        <p><b>③</b> 全书共 <span class="key">100 回</span>，基本由两个故事组成：第 1—7 回写孙悟空出世至大闹天宫，表现他对自由的无限追求与斗争最终失败的悲剧，体现人性自由本质与现实生活约束的矛盾；第 8—100 回写唐僧师徒历经八十一难去西天大雷音寺取经，蕴含"人必须经历艰难才能最终获得幸福成功"的人生真谛。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 主题思想 -->
+<section class="section" id="theme">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-mark">贰</div>
+      <h2>主题思想<span class="en">THEME</span></h2>
+      <div class="sec-line"></div>
+    </div>
+    <div class="quote">
+      <p>本书通过<span class="hl">神话</span>的形式，表现了丰富的社会内容，曲折地反映出现实的社会矛盾，表达了人民的愿望和要求。在孙悟空身上，反映了广大人民群众<span class="hl">反抗专制压迫、战胜邪恶和征服自然力</span>的强烈愿望；深深植根于富有斗争传统的中国人民历史生活的土壤之中，是<span class="hl">中国广大人民群众长期斗争生活的艺术概括</span>。它是理想和现实相结合的产物。</p>
+    </div>
+    <div class="exam-tip">
+      <b>✦ 应试速记（答题可直接套用）</b>
+      <p>《西游记》借助神话形式，<span class="ans">曲折地反映现实社会</span>，歌颂了<span class="ans">反抗压迫、敢于斗争的精神</span>，赞美了唐僧师徒<span class="ans">不畏艰险、持之以恒的取经意志</span>——历经九九八十一难终成正果，说明<span class="ans">只有坚定信念、百折不挠才能取得胜利</span>。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 主要人物 -->
+<section class="section" id="characters">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-mark">叁</div>
+      <h2>主要人物<span class="en">CHARACTERS</span></h2>
+      <div class="sec-line"></div>
+    </div>
+
+    <!-- 唐僧 -->
+    <article class="char-card">
+      <div class="char-head">
+        <div class="char-badge" style="background:linear-gradient(160deg,#d9a441,#b5791f)">唐</div>
+        <div class="char-title"><h3>唐僧</h3><p>取经核心 · 金蝉子转世</p></div>
+      </div>
+      <div class="char-body">
+        <h4>称谓变化</h4>
+        <div class="alias-flow">
+          <span class="chip">江流</span><span class="arrow">→</span>
+          <span class="chip">玄奘</span><span class="arrow">→</span>
+          <span class="chip">唐僧</span><span class="arrow">→</span>
+          <span class="chip">三藏</span><span class="arrow">→</span>
+          <span class="chip">旃檀功德佛</span>
+        </div>
+        <h4>性格特征</h4>
+        <div class="trait-grid">
+          <div class="trait pos"><div class="tag">正面评价</div><p>崇信佛法、严守戒律、目标明确、立场坚定（如<span class="q">"四圣试禅心"</span>）、勇往直前。</p></div>
+          <div class="trait neg"><div class="tag">反面评价</div><p>易信谗言、好坏不分（如<span class="q">"三打白骨精"</span>）、不识仙家宝物、过于拘谨（五庄观不敢吃人参果）。</p></div>
+        </div>
+        <h4>经典情节</h4>
+        <ul class="plot-list">
+          <li>计脱女儿国 → 尸魔三戏唐三藏 → 鬼王夜谒唐三藏 → 玄英洞唐僧供状 → 唐长老不贪富贵。</li>
+          <li><b>四圣试禅心</b><span class="desc">黎山老母、观音、普贤、文殊四位菩萨变成一母三女，试探唐僧师徒取经的决心。唐僧等三人不为所动，只有猪八戒迷恋女色，撞得嘴肿头青，最后被绑在树上。</span></li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 孙悟空 -->
+    <article class="char-card">
+      <div class="char-head">
+        <div class="char-badge" style="background:linear-gradient(160deg,#c8433a,#9a2b22)">悟</div>
+        <div class="char-title"><h3>孙悟空</h3><p>齐天大圣 · 斗战胜佛</p></div>
+      </div>
+      <div class="char-body">
+        <h4>称谓变化</h4>
+        <div class="alias-flow">
+          <span class="chip">石猴</span><span class="arrow">→</span>
+          <span class="chip">美猴王</span><span class="arrow">→</span>
+          <span class="chip">孙悟空</span><span class="arrow">→</span>
+          <span class="chip">弼马温</span><span class="arrow">→</span>
+          <span class="chip">齐天大圣</span><span class="arrow">→</span>
+          <span class="chip">孙行者</span><span class="arrow">→</span>
+          <span class="chip">斗战胜佛</span>
+        </div>
+        <h4>性格特征</h4>
+        <div class="trait-grid">
+          <div class="trait pos"><div class="tag">正面评价</div><p>本领高强、桀骜不驯、爱憎分明、敢于挑战权威、忠诚不贰。</p></div>
+          <div class="trait neg"><div class="tag">反面评价</div><p>喜欢<span class="q">"戴高帽"</span>（如"义激美猴王"）、好胜心强、喜欢搞恶作剧（如"车迟国斗法"）、滥杀无辜（如第五十六回，师徒四人在西去途中碰上强盗打劫，强盗将唐僧吊在树上，为救师父，悟空打杀了两个强盗）。</p></div>
+        </div>
+        <h4>经典情节</h4>
+        <ul class="plot-list">
+          <li><b>大闹天宫</b><span class="desc">悟空偷吃了蟠桃，搅了王母娘娘的蟠桃宴，又盗食了太上老君的金丹后逃离天宫。玉帝派李天王率天兵捉拿；观音菩萨举荐二郎真君助战；太上老君在旁使暗器帮助，最后悟空被擒。</span></li>
+          <li><b>三打白骨精</b><span class="desc">白骨精为吃唐僧肉，先后变作少女、老妇、老翁诱骗唐僧，都被悟空识破。悟空不顾唐僧念咒阻拦，最终将白骨精打死。八戒趁机进谗言，唐僧不辨真伪，逐走悟空。</span></li>
+          <li><b>三调芭蕉扇</b><span class="desc">唐僧师徒被火焰山所阻，悟空向铁扇公主借芭蕉扇。公主扇走悟空，悟空返回变成虫子进入公主肚子里，却被公主用假扇哄骗（一调）；悟空变成牛魔王模样骗取真扇，被牛魔王发现（二调）；牛魔王变成八戒将扇子骗回，悟空、八戒与其打斗，一众神佛都来助阵，制服牛魔王，取得芭蕉扇，扇灭火焰山之火，师徒四人过了火焰山（三调）。</span></li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 猪八戒 -->
+    <article class="char-card">
+      <div class="char-head">
+        <div class="char-badge" style="background:linear-gradient(160deg,#c07a3e,#8f4f22)">戒</div>
+        <div class="char-title"><h3>猪八戒</h3><p>天蓬元帅 · 净坛使者</p></div>
+      </div>
+      <div class="char-body">
+        <h4>称谓变化</h4>
+        <div class="alias-flow">
+          <span class="chip">天蓬元帅</span><span class="arrow">→</span>
+          <span class="chip">猪刚鬣</span><span class="arrow">→</span>
+          <span class="chip">猪悟能</span><span class="arrow">→</span>
+          <span class="chip">猪八戒</span><span class="arrow">→</span>
+          <span class="chip">净坛使者</span>
+        </div>
+        <h4>性格特征</h4>
+        <div class="trait-grid">
+          <div class="trait pos"><div class="tag">正面评价</div><p>忠心耿耿、知错就改（四圣试禅心受挫后认错）、善良憨厚、聪明机智（如"义激美猴王"），是取经途中的重要人物；战斗勇猛，对敌斗争从不屈服，是孙悟空斩妖除怪不可缺少的帮手。</p></div>
+          <div class="trait neg"><div class="tag">反面评价</div><p>对取经事业缺乏坚定意志，一遇困难就嚷嚷散伙；爱搬弄是非（如"三打白骨精"）、爱占小便宜、贪恋女色（如<span class="q">"计收猪八戒""四圣试禅心"</span>）、好吃懒做、见识短浅。</p></div>
+        </div>
+        <h4>经典情节</h4>
+        <ul class="plot-list">
+          <li>高老庄招亲 → 大战流沙河 → 四圣试禅心 → 猪八戒助力败魔王。</li>
+          <li><b>义激美猴王</b><span class="desc">悟空被逐后，唐僧、沙僧落入黄袍怪之手，八戒向悟空求助，悟空不愿帮忙。八戒用激将法，谎称妖精咒骂悟空，激怒了他，促使悟空重出花果山。</span></li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 沙悟净 -->
+    <article class="char-card">
+      <div class="char-head">
+        <div class="char-badge" style="background:linear-gradient(160deg,#3f8a76,#245a4c)">净</div>
+        <div class="char-title"><h3>沙悟净</h3><p>卷帘大将 · 金身罗汉</p></div>
+      </div>
+      <div class="char-body">
+        <h4>生平经历</h4>
+        <p style="font-size:.93rem;color:var(--ink-soft);line-height:1.9">原是天庭中的<span class="hl" style="color:var(--cinnabar);font-weight:600">卷帘大将</span>，失手打碎玻璃盏被贬下凡，盘踞在流沙河，以吃人为生。后在流沙河被唐僧收为徒弟。后与唐僧、孙悟空、猪八戒及白龙马一起去西天取经，经历九九八十一难后，功德圆满，被如来佛祖封为<span class="hl" style="color:var(--cinnabar);font-weight:600">金身罗汉</span>。</p>
+        <h4>称谓变化</h4>
+        <div class="alias-flow">
+          <span class="chip">卷帘大将</span><span class="arrow">→</span>
+          <span class="chip">沙悟净</span><span class="arrow">→</span>
+          <span class="chip">沙僧</span><span class="arrow">→</span>
+          <span class="chip">金身罗汉</span>
+        </div>
+        <h4>性格特征</h4>
+        <div class="trait-grid">
+          <div class="trait pos"><div class="tag">正面评价</div><p>忠厚诚恳、任劳任怨、正直无私、忠心不二。</p></div>
+          <div class="trait neg"><div class="tag">反面评价</div><p>生气不足，缺乏主见。</p></div>
+        </div>
+        <h4>经典情节</h4>
+        <ul class="plot-list">
+          <li>打碎玻璃盏 → 木叉奉法收悟净 → 真假美猴王（沙僧赴南海辨真假） → 小雷音寺遇难 → 大战流沙河。</li>
+          <li><b>大战流沙河</b><span class="desc">师徒三人来到流沙河畔，流沙河中妖怪抢唐僧失败后钻入水中，不肯上岸。悟空去见观音，观音让木叉与悟空同去降妖。木叉叫出妖怪悟净。唐僧收悟净为徒，悟净以颈下骷髅结成法船，渡唐僧过河。</span></li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- 白龙马 -->
+    <article class="char-card">
+      <div class="char-head">
+        <div class="char-badge" style="background:linear-gradient(160deg,#4a7392,#2f4f68)">龙</div>
+        <div class="char-title"><h3>白龙马</h3><p>西海龙王三太子 · 八部天龙马</p></div>
+      </div>
+      <div class="char-body">
+        <h4>生平经历</h4>
+        <p style="font-size:.93rem;color:var(--ink-soft);line-height:1.9">原为<span class="hl" style="color:var(--cinnabar);font-weight:600">西海龙王之子</span>，因纵火烧了殿上明珠，犯了死罪，被观音所救。观音让他在鹰愁涧等取经人，后遇唐僧，吃了其白马，被观音度化做了唐僧的脚力。</p>
+        <h4>称谓变化</h4>
+        <div class="alias-flow">
+          <span class="chip">敖烈</span><span class="arrow">→</span>
+          <span class="chip">小白龙</span><span class="arrow">→</span>
+          <span class="chip">白龙马</span><span class="arrow">→</span>
+          <span class="chip">八部天龙马</span>
+        </div>
+        <h4>相关情节</h4>
+        <ul class="plot-list">
+          <li><b>鹰愁涧收白龙马（第十五回）</b><span class="desc">唐僧在五行山收孙悟空为徒。师徒一路西行，途经蛇盘山，唐僧的马被鹰愁涧中戴罪苦度时光的西海龙王之子吃掉了。观音赶来，将他变成白马，随唐僧取经。</span></li>
+        </ul>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- 应考专题 -->
+<section class="section" id="exam">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-mark">肆</div>
+      <h2>应考专题<span class="en">EXAM FOCUS · 天津常考</span></h2>
+      <div class="sec-line"></div>
+    </div>
+
+    <!-- 妖怪速查表 -->
+    <div class="special-card">
+      <div class="sc-head"><span class="num">壹</span><h3>妖怪 · 原形 · 主人 · 收服者</h3><span class="en">选择/填空高频</span></div>
+      <div class="sc-body">
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>妖怪</th><th>原形 / 身份</th><th>主人</th><th>收服者</th><th>回目</th></tr></thead>
+            <tbody>
+              <tr><td>黑熊精</td><td>黑熊，偷锦襕袈裟</td><td>—</td><td>观音（收为守山大神，<span class="hl">禁箍</span>）</td><td>16—17</td></tr>
+              <tr><td>黄风怪</td><td>灵山脚下得道老鼠</td><td>—</td><td>灵吉菩萨</td><td>20—21</td></tr>
+              <tr><td>金角、银角</td><td>太上老君看金炉、银炉的童子</td><td>太上老君</td><td>太上老君</td><td>32—35</td></tr>
+              <tr><td>黄袍怪</td><td>奎木狼（二十八宿之一）</td><td>天庭</td><td>众星宿召回</td><td>28—31</td></tr>
+              <tr><td>红孩儿</td><td>牛魔王之子，三昧真火</td><td>—</td><td>观音（善财童子，<span class="hl">金箍</span>）</td><td>40—42</td></tr>
+              <tr><td>鼍龙</td><td>黑水河怪</td><td>西海龙王（外甥）</td><td>摩昂太子</td><td>43</td></tr>
+              <tr><td>青牛精</td><td>太上老君坐骑，金刚琢</td><td>太上老君</td><td>太上老君</td><td>50—52</td></tr>
+              <tr><td>灵感大王</td><td>观音池中金鱼</td><td>观音</td><td>观音（鱼篮）</td><td>47—49</td></tr>
+              <tr><td>六耳猕猴</td><td>假悟空</td><td>—</td><td>如来识破，悟空打死</td><td>57—58</td></tr>
+              <tr><td>牛魔王、铁扇公主</td><td>火焰山，芭蕉扇</td><td>—</td><td>众神佛助阵降伏</td><td>59—61</td></tr>
+              <tr><td>九头虫</td><td>万圣龙王女婿</td><td>—</td><td>二郎神、哮天犬</td><td>62—63</td></tr>
+              <tr><td>黄眉怪</td><td>弥勒佛司磬的黄眉童儿</td><td>弥勒佛</td><td>弥勒佛</td><td>65—66</td></tr>
+              <tr><td>赛太岁</td><td>观音坐骑金毛犼</td><td>观音</td><td>观音</td><td>67—71</td></tr>
+              <tr><td>蜘蛛精、蜈蚣精</td><td>盘丝洞七女、多目怪</td><td>—</td><td>毗蓝婆菩萨</td><td>72—73</td></tr>
+              <tr><td>狮驼岭三怪</td><td>青毛狮、黄牙象、大鹏雕</td><td>文殊、普贤、如来</td><td>文殊、普贤收坐骑；如来收大鹏</td><td>74—77</td></tr>
+              <tr><td>白鹿精</td><td>寿星坐骑，比丘国国丈</td><td>南极寿星</td><td>寿星</td><td>78—79</td></tr>
+              <tr><td>金鼻白毛老鼠精</td><td>陷空山无底洞，李天王义女</td><td>李天王</td><td>李天王、哪吒</td><td>80—83</td></tr>
+              <tr><td>玉兔精</td><td>广寒宫玉兔</td><td>太阴星君</td><td>太阴星君</td><td>93—95</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- 悟空成长线 -->
+    <div class="special-card">
+      <div class="sc-head"><span class="num">贰</span><h3>孙悟空的成长线</h3><span class="en">从猴到佛的蜕变</span></div>
+      <div class="sc-body">
+        <div class="growth">
+          <div class="growth-item"><div class="stage">石猴出世<br>拜师学艺</div><div class="detail"><b>天真求道</b>：花果山仙石孕育，漂洋过海拜菩提祖师，学得七十二变与筋斗云。<span class="ep">（第 1—2 回）</span></div></div>
+          <div class="growth-item"><div class="stage">大闹天宫</div><div class="detail"><b>桀骜不驯、追求自由</b>：讨金箍棒、勾生死簿、自封齐天大圣，偷蟠桃盗金丹，被如来压于五行山下。<span class="ep">（第 3—7 回）</span></div></div>
+          <div class="growth-item"><div class="stage">五行山归正</div><div class="detail"><b>被迫收敛、戴上紧箍</b>：唐僧揭去六字真言收其为徒，因打杀六贼负气离开，听龙王劝返回，从此死心塌地护师。<span class="ep">（第 8、14 回）</span></div></div>
+          <div class="growth-item"><div class="stage">三打白骨精被逐</div><div class="detail"><b>忠而见疑、忍辱负重</b>：三次识破白骨精，却被八戒进谗、唐僧误解赶走，仍心系师父。<span class="ep">（第 27 回）</span></div></div>
+          <div class="growth-item"><div class="stage">真假美猴王</div><div class="detail"><b>心性磨砺、二心归一</b>：六耳猕猴作乱，观音、天庭、地府皆难辨，终由如来识破；此后悟空再未离队。<span class="ep">（第 57—58 回）</span></div></div>
+          <div class="growth-item"><div class="stage">功成受封</div><div class="detail"><b>修成正果</b>：历九九八十一难，被如来封为<span class="hl">斗战胜佛</span>，金箍自然脱落。<span class="ep">（第 100 回）</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 三字情节 -->
+    <div class="special-card">
+      <div class="sc-head"><span class="num">叁</span><h3>常考的「三」字情节</h3><span class="en">简答题高频</span></div>
+      <div class="sc-body">
+        <div class="three-grid">
+          <div class="three-item"><h4>三打白骨精 <span>第27回</span></h4><p>白骨精三变：<b>村姑（美貌农妇）→ 老妇 → 老翁</b>，均被悟空识破打杀，现出白骨夫人原形；唐僧受八戒挑拨逐走悟空。</p></div>
+          <div class="three-item"><h4>三调芭蕉扇 <span>第59—61回</span></h4><p><b>一调</b>被罗刹女扇到小须弥山，得定风丹后变虫入腹借得假扇；<b>二调</b>变牛魔王骗得真扇又被骗回；<b>三调</b>与八戒合力、众神助阵降牛魔王，扇灭火焰山。</p></div>
+          <div class="three-item"><h4>三次离开队伍 <span>14/27/56回</span></h4><p><b>第一次</b>因打杀六贼负气出走（14回）；<b>第二次</b>因三打白骨精被逐（27回）；<b>第三次</b>因打杀强盗被赶走（56回）。第57回真假美猴王是离队，非被逐。</p></div>
+          <div class="three-item"><h4>车迟国三妖斗法 <span>第44—46回</span></h4><p>虎力、鹿力、羊力三大仙，与悟空赌<b>求雨、坐禅、隔板猜物、砍头、剖腹、下油锅</b>，三妖先后现出黄毛虎、白毛角鹿、羚羊原形而死。</p></div>
+          <div class="three-item"><h4>狮驼岭三怪 <span>第74—77回</span></h4><p>青毛狮、黄牙象、大鹏雕， 分别是<b>文殊坐骑、普贤坐骑与如来的舅父</b>，是取经路上最强的妖怪集团之一。</p></div>
+          <div class="three-item"><h4>三个箍儿 <span>第8回</span></h4><p>如来赐观音金、紧、禁三箍：<b>紧箍→悟空，禁箍→黑熊精，金箍→红孩儿</b>。此对应关系为选择题常考点。</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 故事情节 -->
+<section class="section" id="plot">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-mark">伍</div>
+      <h2>故事情节<span class="en">STORY &amp; CHAPTERS · 一百回</span></h2>
+      <div class="sec-line"></div>
+    </div>
+
+    <div class="arc-controls">
+      <button type="button" data-toggle="open">全部展开</button>
+      <button type="button" data-toggle="close">全部收起</button>
+    </div>
+    <div class="jump-row">
+      <label for="arcJump">跳转到故事段落：</label>
+      <select id="arcJump">
+        <option value="">— 请选择 —</option>
+          <option value="arc-1">第一至二回 · 猴王出世</option>
+          <option value="arc-2">第三至七回 · 大闹天宫</option>
+          <option value="arc-3">第八至十二回 · 取经缘起</option>
+          <option value="arc-4">十三至二十三回 · 玄奘初遇磨难，途中收徒</option>
+          <option value="arc-5">二十四至二十六回 · 大闹五庄观</option>
+          <option value="arc-6">第二十七回 · 三打白骨精</option>
+          <option value="arc-7">二十八至三十一回 · 收服黄袍怪，悟空回归</option>
+          <option value="arc-8">三十二至三十五回 · 平顶山历险</option>
+          <option value="arc-9">三十六至三十九回 · 乌鸡国降妖</option>
+          <option value="arc-10">四十至四十三回 · 智取红孩儿，黑水河收妖</option>
+          <option value="arc-11">四十四至四十六回 · 车迟国斗法</option>
+          <option value="arc-12">四十七至四十九回 · 大战通天河</option>
+          <option value="arc-13">五十至五十二回 · 金兜山降青牛精</option>
+          <option value="arc-14">五十三至五十五回 · 女儿国奇遇</option>
+          <option value="arc-15">五十六至五十八回 · 真假美猴王</option>
+          <option value="arc-16">五十九至六十一回 · 三调芭蕉扇</option>
+          <option value="arc-17">六十二至六十三回 · 祭赛国除妖</option>
+          <option value="arc-18">六十四至六十七回 · 荆棘岭除树精 · 小雷音寺降妖 · 七绝山除蟒蛇精</option>
+          <option value="arc-19">六十八至七十一回 · 朱紫国降妖</option>
+          <option value="arc-20">七十二至七十三回 · 盘丝洞受难</option>
+          <option value="arc-21">七十四至七十七回 · 狮驼岭斗三魔</option>
+          <option value="arc-22">七十八至七十九回 · 比丘国收妖</option>
+          <option value="arc-23">八十至八十三回 · 陷空山遇老鼠精</option>
+          <option value="arc-24">八十四至八十六回 · 灭法国劝善 · 隐雾山除豹子精</option>
+          <option value="arc-25">八十七至九十回 · 凤仙郡求雨 · 玉华县传艺</option>
+          <option value="arc-26">九十一至九十二回 · 金平府除犀牛怪</option>
+          <option value="arc-27">九十三至九十五回 · 天竺国收玉兔精</option>
+          <option value="arc-28">九十六至九十七回 · 地灵县救寇员外</option>
+          <option value="arc-29">九十八至一百回 · 取经功成</option>
+      </select>
+    </div>
+
+    <!-- 1-2 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-1"><span class="range-chip">第一至二回</span><h3>猴王出世</h3></div>
+      <div class="arc-body">
+        <details class="chapter" open><summary><span class="ch-no">第一回</span>灵根孕育源流出 心性修持大道生</summary><div class="content">东胜神洲傲来国海中有花果山，山顶上一仙石孕育出一石猴。石猴在所居涧水源头寻到名为<span class="hl">“水帘洞”</span>的石洞，被群猴拥戴为王。又过三五百年，石猴忽为人生无常、不得久寿而悲啼。根据一老猴指点，石猴经南赡部洲到西牛贺洲，上灵台方寸山，入斜月三星洞，拜见菩提祖师，被收为徒，起名曰<span class="hl">孙悟空</span>。</div></details>
+        <details class="chapter" open><summary><span class="ch-no">第二回</span>悟彻菩提真妙理 断魔归本合元神</summary><div class="content">石猴为寻找长生不老的仙方，独自驾筏出门求学，师承菩提祖师，得名孙悟空。悟空从祖师学得长生之道、<span class="hl">七十二般变化</span>及<span class="hl">“筋斗云”</span>。一日，悟空受众人挑唆，变为松树，引起祖师不快，被逐出洞。回到花果山，与占山妖魔厮斗取胜，带回被掳的众猴与物品。</div></details>
+      </div>
+    </div>
+
+    <!-- 3-7 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-2"><span class="range-chip">第三至七回</span><h3>大闹天宫</h3></div>
+      <div class="arc-body">
+        <details class="chapter" open><summary><span class="ch-no">第三回</span>四海千山皆拱伏 九幽十类尽除名</summary><div class="content">悟空听从赤尻马猴和通背猿猴的建议，设法将傲来国库馆里兵器搬进山中，操演群猴。山中妖、兽纷纷拜悟空为尊。悟空向龙王讨得重一万三千五百斤的<span class="hl">“如意金箍棒”</span>。在幽冥界强行勾掉猴属在生死簿上的姓名。龙王和阎王表奏玉帝，请旨收伏妖猴。玉帝派太白金星赴花果山招安悟空。</div></details>
+        <details class="chapter" open><summary><span class="ch-no">第四回</span>官封弼马心何足 名注齐天意未宁</summary><div class="content">在天宫，悟空被授予<span class="hl">“弼马温”</span>之官，他得知此官为“不入流”的小官后，怒回花果山，自封<span class="hl">“齐天大圣”</span>。玉帝命托塔李天王与其子哪吒太子擒悟空，被悟空打败。太白金星再次招安悟空。玉帝命造齐天大圣府，让悟空居住。</div></details>
+        <details class="chapter" open><summary><span class="ch-no">第五回</span>乱蟠桃大圣偷丹 反天宫诸神捉怪</summary><div class="content">悟空管理蟠桃园，却偷吃尽园中大桃。王母娘娘设<span class="hl">“蟠桃胜会”</span>，命仙女摘桃，悟空从仙女处得知自己未收到邀请，便赴瑶池喝光仙酒；吃尽太上老君葫芦内的金丹，逃回花果山。玉帝令托塔天王率天兵去捉拿悟空。悟空打退了众天神。</div></details>
+        <details class="chapter" open><summary><span class="ch-no">第六回</span>观音赴会问原因 小圣施威降大圣</summary><div class="content">南海观音徒弟木吒协助天王，战败而归。观音又荐二郎神。二郎神与悟空大战，太上老君在天观战，丢下金刚镯，击中悟空。众神押其回上界。玉帝传旨将悟空押赴斩妖台处死。</div></details>
+        <details class="chapter" open><summary><span class="ch-no">第七回</span>八卦炉中逃大圣 五行山下定心猿</summary><div class="content">刀砍斧剁、火烧雷击无法伤害悟空，太上老君将悟空置入炼丹炉烧炼，四十九天后，悟空依然毫发无损，还炼成<span class="hl">火眼金睛</span>，便一路打往天庭，大闹天宫。玉帝请来如来佛。孙悟空一路筋斗云，跳不出佛掌。如来将五指化为大山，压住悟空。命土地神用铁丸铜汁饲喂悟空。</div></details>
+      </div>
+    </div>
+
+    <!-- 8-12 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-3"><span class="range-chip">第八至十二回</span><h3>取经缘起</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第八回</span>我佛造经传极乐 观音奉旨上长安</summary><div class="content">孙悟空大闹天宫五百年后，如来佛欲寻一信徒，让其历尽艰辛来西天求取真经，以使佛法永传东土、劝善众人。观音率木吒，带着佛祖的五件宝物（<span class="hl">锦襕袈裟、九环锡杖，以及金、紧、禁三个箍</span>）。三个箍的归属是常考对应：<span class="hl">紧箍→悟空、禁箍→黑熊精（守山大神）、金箍→红孩儿（善财童子）</span>。观音驾云前往东土大唐寻找取经人，一路上收服沙悟净、猪悟能和小白龙，劝化孙悟空，让他们共保取经人。</div></details>
+        <details class="chapter"><summary><span class="ch-no">附录</span>陈光蕊赴任逢灾 江流僧复仇报本</summary><div class="content">大唐贞观年间，新科状元陈光蕊被宰相殷开山招为女婿，被任为江州州主。陈光蕊携妻子殷温娇赴任，途中被船家刘洪杀害，刘洪强占殷温娇并冒名顶替前往江州赴任。陈被龙王救活，收于龙宫。殷温娇生下遗腹子，无奈之下将婴儿放在木板上抛于江中。金山寺长老救下孩子，起名江流，江流十八岁时出家修行，起法名<span class="hl">玄奘</span>。长老为其说知身世，玄奘寻见母亲，后径往京师找外祖诉冤。刘洪被处极刑，陈光蕊还阳复活。玄奘立意参禅，入洪福寺继续修行。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第九回</span>袁守诚妙算无私曲 老龙王拙计犯天条</summary><div class="content">袁守诚为渔翁张稍算卦，使他每天都能满载而归，泾河龙王为使袁守诚预卜落空，私改降雨时辰、雨量，触犯天条。袁守诚断言龙王将被监斩官魏征处斩，并让龙王向唐太宗求生路。太宗梦见龙王求情，答应了他，命魏征入朝，使其不能斩龙。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第十回</span>二将军宫门镇鬼 唐太宗地府还魂</summary><div class="content">魏征与太宗对弈时，因倦小憩，并在梦中斩泾河龙王。当晚太宗梦见泾河龙王提头来索命，自此身心不安而患病。为防鬼祟，他令尉迟恭、秦叔宝夜守宫门。太宗不久亡故，在阴间遇判官崔珏。崔珏为太宗<span class="hl">添寿二十年</span>。还阳途中，太宗被冤鬼纠缠，散金银给众鬼而脱身。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第十一回</span>还受生唐王遵善果 度孤魂萧瑀正空门</summary><div class="content">唐太宗还魂，登朝宣布大赦天下，并行善劝善，严禁毁僧谤佛。后出榜招僧，修建水陆大会，超度冥府孤魂，众人推举陈玄奘主持水陆大会，太宗许之。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第十二回</span>玄奘秉诚建大会 观音显象化金蝉</summary><div class="content">观音菩萨变成疥癞游僧，将九环锡杖和锦襕袈裟献给太宗。太宗将其赐予玄奘。水陆大会上，观音菩萨观看玄奘讲经，后现出真身，上台对玄奘讲大乘佛法的妙处，玄奘主动向太宗请命前往西天拜佛求经，太宗封其为<span class="hl">“御弟圣僧”</span>，赐号为<span class="hl">“三藏”</span>。并为玄奘践行，三藏唐僧谢恩出关而去。</div></details>
+      </div>
+    </div>
+
+    <!-- 13-23 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-4"><span class="range-chip">十三至二十三回</span><h3>玄奘初遇磨难，途中收徒</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第十三回</span>陷虎穴金星解厄 双叉岭伯钦留僧</summary><div class="content">玄奘与两名随从刚出大唐山河边界，便在双叉岭遇到老虎精、野牛精、熊罴精。两名随从被杀害，玄奘得大白金星解救。玄奘独自牵马前行，又遇两只猛虎，幸被猎户刘伯钦所救。唐僧行至<span class="hl">两界山（五行山）</span>，忽听喊声如雷：“我师父来也！”</div></details>
+        <details class="chapter"><summary><span class="ch-no">第十四回</span>心猿归正 六贼无踪</summary><div class="content">在两界山，玄奘解救了孙悟空，悟空拜玄奘为师。师徒途中遇到六个强盗，悟空将他们打死，玄奘责怪悟空，悟空负气离开（<span class="hl">第一次离开</span>），去了龙王的水晶宫。观音菩萨变作老母将紧箍咒授予玄奘。悟空听从龙王劝告回到玄奘身边，戴上紧箍咒，自此死心塌地保护玄奘取经。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第十五回</span>蛇盘山诸神暗佑 鹰愁涧意马收缰</summary><div class="content">师徒行至蛇盘山鹰愁涧，一条龙蹿出水来将白马吞入肚中。玄奘由菩萨派来的神仙保护，悟空独自与小龙打斗，小龙不敌躲藏了起来。后观音菩萨前来收服了小白龙，并将其变作白马，驮负玄奘西去取经。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第十六回</span>观音院僧谋宝贝 黑风山怪窃袈裟</summary><div class="content">师徒到观音禅院借宿，悟空将锦襕袈裟拿出来炫耀，引起寺院主持<span class="hl">金池长老</span>的贪心，金池长老与僧徒合谋要烧死玄奘与悟空，以独占袈裟。悟空识破阴谋，借来广目天王的辟火罩保护玄奘，寺院被烧，黑风山熊罴怪趁乱偷走袈裟。金池长老撞墙身亡，悟空上黑风山寻妖索要袈裟。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第十七回</span>孙行者大闹黑风山 观世音收伏熊罴怪</summary><div class="content">悟空上黑风山寻找袈裟，见一黑汉正与一道士和一白衣秀士商量开佛衣会，遂打死白衣秀士蛇怪，与黑汉熊精相斗。悟空在洞外打死一小妖，得到请帖，变为金池长老赴会，因被识破，只好请来观音。观音变为道士，劝熊怪服下悟空变的仙丹，悟空在肚内使熊怪痛不可忍，只好交回袈裟皈依佛门。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第十八回</span>观音院唐僧脱难 高老庄行者降魔</summary><div class="content">悟空与玄奘来到高老庄，得知高太公的女儿高翠兰被妖怪强占。悟空救出被困在后院的高翠兰，自己变作高翠兰与妖怪周旋，套出了妖怪乃是<span class="hl">云栈洞猪刚鬣</span>。悟空现出真身，猪刚鬣慌忙逃走，悟空紧追。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第十九回</span>云栈洞悟空收八戒 浮屠山玄奘受心经</summary><div class="content">悟空与猪刚鬣在福陵山激战，猪刚鬣败退云栈洞。悟空到云栈洞叫阵，偶然提起取经一事，猪刚鬣告知自己受菩萨点化，在此等候取经之人。悟空将其带到玄奘面前，玄奘得知原委后收他为徒，起法名<span class="hl">猪悟能</span>，别名猪八戒。师徒三人在浮屠山遇到乌巢禅师，玄奘得授《多心经》。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第二十回</span>黄风岭唐僧有难 半山中八戒争先</summary><div class="content">师徒三人行至黄风岭，玄奘被虎先锋用金蝉脱壳之计捉去，献给黄风怪，黄风怪准备吃掉玄奘。悟空赶来，在黄风口与虎先锋打斗，虎先锋不敌，被八戒一耙打死。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第二十一回</span>护法设庄留大圣 须弥灵吉定风魔</summary><div class="content">黄风怪为报虎先锋之仇出洞与悟空打斗，不分胜负。黄风怪吹出一阵黄风，悟空眼睛被伤，护法伽蓝变作老者治好悟空眼睛。悟空变作蚊子潜入黄风洞，探知黄风怪最怕灵吉菩萨，便请来灵吉菩萨收服妖怪——原来黄风怪是灵山脚下得道老鼠，因偷了清油下界为妖。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第二十二回</span>八戒大战流沙河 木叉奉法收悟净</summary><div class="content">师徒过了黄风岭，来到流沙河。河中妖怪蹿出水面欲劫唐僧，八戒、悟空去战，在水中大战三次不分胜负。悟空前往菩萨处求助，菩萨派木吒同悟空前去收服妖怪。唐僧得知因果后收妖怪为徒，起法名<span class="hl">沙悟净</span>，别称沙和尚。悟净以颈下骷髅结成法船，渡唐僧过河，继续西行。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第二十三回</span>三藏不忘本 四圣试禅心</summary><div class="content">黎山老母、南海观音、普贤菩萨、文殊菩萨下凡变作富家遗孀与千金小姐，以招婿试探师徒四人道心。唐僧、悟空、沙僧三人不为所动，唯独八戒心意动摇。撞天婚时八戒抓不住三个女儿中的任何一个，女主人又让他试穿女儿亲制的汗衫，并约定穿得下谁的就娶谁。八戒刚穿上其中一件，汗衫就变成绳子将他紧紧绑住，被吊在树林里一夜，第二天被悟空等救下。</div></details>
+      </div>
+    </div>
+
+    <!-- 24-26 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-5"><span class="range-chip">二十四至二十六回</span><h3>大闹五庄观</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第二十四回</span>万寿山大仙留故友 五庄观行者窃人参</summary><div class="content">万寿山五庄观中有树结人参果，吃了极能延寿。唐僧师徒到五庄观投宿，清风、明月两位道童奉师父镇元大仙之命，将两枚人参果奉送给唐僧。唐僧误认为未满三日的婴孩，不敢食用。八戒无意间听到，怂恿悟空去偷人参果。悟空不识人参果习性，打了四个，一个入土而没，剩余三个师兄弟分着吃了。清风、明月发现少了果子后，便去辱骂唐僧。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第二十五回</span>镇元仙赶捉取经僧 孙行者大闹五庄观</summary><div class="content">悟空三人承认偷吃了人参果，两个道童辱骂得更加厉害，悟空一怒之下将人参果树推倒。道童设计把唐僧师徒锁入正殿，悟空弄个瞌睡虫，使个“解锁法”，师徒夜间逃走。镇元大仙纵云赶上，用袍袖将唐僧一行尽笼而回，欲鞭打四人出气，悟空把两腿变作熟铁腿，揽下所有鞭打。夜间悟空将柳树变成四人模样，师徒再次逃出，仍被镇元子捉回。镇元子命将悟空下锅油炸，悟空将石狮变成自身模样，砸漏了油锅，真人却在云端旁观。镇元子大怒要油炸唐僧，悟空无奈现身。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第二十六回</span>孙悟空三岛求方 观世音甘泉活树</summary><div class="content">镇元大仙与悟空约定：救活果树便放了唐僧，并结为八拜之交。悟空先到蓬莱仙境，后到方丈仙山，再到瀛洲海岛，遍求海上诸仙，未能求得活树良方，于是往东洋大海拜见观音。观音与悟空同去，以净瓶甘露复活果树。镇元子开人参果会，款待观音、诸仙与唐僧师徒，并与悟空结为兄弟。</div></details>
+      </div>
+    </div>
+
+    <!-- 27 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-6"><span class="range-chip">第二十七回</span><h3>三打白骨精</h3></div>
+      <div class="arc-body">
+        <details class="chapter" open><summary><span class="ch-no">第二十七回</span>尸魔三戏唐三藏 圣僧恨逐美猴王</summary><div class="content">白骨精第一次变成为夫送饭的美貌农妇，被摘桃回来的悟空一眼识破，抡棒就打，白骨精留下一具假尸首脱身而去。八戒趁机进谗言，唐僧怒念紧箍咒，要赶悟空离开，悟空讨饶，唐僧饶过他一次。第二次，白骨精变成一个老妇人假装寻女，又被悟空识破打死；八戒又进谗言，唐僧再逐悟空，悟空请唐僧褪下头上金箍，唐僧无法，再次原谅悟空。第三次，白骨精变成看经念佛的老公公寻找妻女，再被悟空识破，悟空将他一根打死，妖怪现出白骨夫人原形。唐僧受八戒挑拨，认为悟空<span class="hl">滥杀无辜</span>，写书和他断绝师徒情谊，逐走悟空。（<span class="hl">第二次离开</span>）</div></details>
+      </div>
+    </div>
+
+    <!-- 28-31 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-7"><span class="range-chip">二十八至三十一回</span><h3>收服黄袍怪，悟空回归</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第二十八回</span>花果山群妖聚义 黑松林三藏逢魔</summary><div class="content">悟空回到花果山，播风扬石，砸死上山捕猴的众猎户，重修花果山，复整水帘洞。唐僧三人行至黑松林，八戒化缘偷懒睡觉，沙僧前去寻他。唐僧久等二人不得，去寻二人，误入碗子山波月洞，被妖怪捉住。八戒、沙僧寻师到了妖洞，与黄袍怪在半空中打斗，不分胜负。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第二十九回</span>脱难江流来国土 承恩八戒转山林</summary><div class="content">黄袍怪的夫人、宝象国三公主百花羞看见洞内被缚的唐僧，让他为自己送信。公主谎称梦见金甲神人来讨誓愿，想放了唐僧当作还愿，黄袍怪同意了公主的请求。师徒三人来到宝象国，将信件交给国王，国王伤心不已，欲救公主。八戒、沙僧前往妖洞营救公主，与黄袍怪激战，八戒败逃、沙僧被捉。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第三十回</span>邪魔侵正法 意马忆心猿</summary><div class="content">黄袍怪猜是公主走了风声，怒将公主推在地上与沙僧对质，沙僧称是唐僧认出公主画像，国王才派他们降妖。黄袍怪变作俊俏驸马去见驾，谎称公主是自己打猎时救下的，而唐僧却是虎精。黄袍怪用法术将唐僧变作猛虎，众人将唐僧捉进铁笼。白龙马听说唐僧是虎精，怒而变作宫女去刺杀妖怪，与妖怪打斗被打伤腿后掉进御水河。八戒回来，白龙马开口求八戒去请悟空。八戒到花果山寻悟空，悟空询问八戒前来何事，八戒不肯讲实情，被悟空戏弄。八戒焦急下山并暗骂悟空，被众猴捉回。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第三十一回</span>猪八戒义激猴王 孙行者智降妖怪</summary><div class="content">八戒向悟空道出实情，用激将法激悟空去擒妖。悟空用妖怪的小孩向公主换出沙僧，又让师弟去引妖怪来。悟空答应救公主，自己则变成公主入洞。小孩被扔在宝象国白玉阶下，妖怪便回洞查探。悟空假称因孩子被抢哭得心疼，妖怪吐出内丹舍利替他医治，悟空将内丹吞进肚子，现出原形。妖怪命小妖层层围住山洞，悟空变成三头六臂打杀众妖。悟空使破绽趁机打妖怪的头，妖怪却消失不见。悟空上天查问，得知是<span class="hl">奎木狼</span>下界，众星宿念咒召唤躲在山洞的奎星，将他押见玉帝。奎星道出前因后果，玉帝贬他去兜率宫烧火。悟空带公主回国，并将笼中老虎放出，使法术将唐僧变回真身。</div></details>
+      </div>
+    </div>
+
+    <!-- 32-35 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-8"><span class="range-chip">三十二至三十五回</span><h3>平顶山历险</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第三十二回</span>平顶山功曹传信 莲花洞木母逢灾</summary><div class="content">师徒四人西行至一高山，日值功曹变成樵夫告知山中有妖魔作祟，十分险恶。悟空哄唐僧同意让他调度猪八戒，让八戒去巡山，自己变作虫子叮在他耳后。八戒偷懒睡觉，被变作啄木鸟的悟空啄醒，只好编谎去骗唐僧，被悟空戳穿。八戒又去巡山，却被持画像巡山的<span class="hl">银角大王</span>认出并捉住。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第三十三回</span>外道迷真性 元神助本心</summary><div class="content">银角大王变作跌折腿的道士喊救命，谎称徒弟被虎衔去，并要悟空背他，遣来三座大山压住悟空，将唐僧、沙僧捉去。金角、银角令小妖精细鬼、伶俐虫拿<span class="hl">紫金红葫芦和羊脂玉净瓶</span>去装悟空。土地、山神将悟空救出，悟空变作老道人哄骗两个小妖，谎称自己是要用能装天的葫芦来换宝物的神仙。哪吒用旗子将星辰遮住帮悟空骗过小妖，换来了宝物。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第三十四回</span>魔王巧算困心猿 大圣腾那骗宝贝</summary><div class="content">妖怪差巴山虎、倚海龙去请压龙洞的老母亲带幌金绳来。悟空将毫毛和自己变作小妖去见那老妖，将其打死，原来是个<span class="hl">九尾狐狸</span>。悟空拿了幌金绳，变作狐狸老妖来到莲花洞，被吊着的八戒识破。银角大王持七星宝剑与悟空大战，悟空抛出幌金绳将银角捆住，银角念松绳咒解脱反将悟空捆住，化成一个金圈套住悟空颈项。悟空变成钢锉锉断金圈脱身，又变成小妖偷走幌金绳。悟空化名行者孙叫战，被银角装进紫金红葫芦，骗妖怪打开葫芦后逃出，并用毫毛变成假葫芦，偷出了真葫芦。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第三十五回</span>外道施威欺正性 心猿获宝伏邪魔</summary><div class="content">悟空化名行者孙叫战，银角大王被悟空装入紫金红葫芦。金角大王与悟空大战，用芭蕉扇扇出烈火对付悟空。悟空用毫毛变一假身，真身进入莲花洞内打算救唐僧，看到玉净瓶便拿着瓶子离开。悟空趁金角大王睡觉时偷芭蕉扇，金角惊醒，二人大战，金角不敌投奔压龙洞。悟空救出唐僧、八戒和沙僧。悟空将金角大王装入玉净瓶。此时<span class="hl">太上老君</span>来临，告知悟空他受观音之托，让看金炉、银炉的二位童子化为两个妖魔考验唐僧师徒。两位童子复活随太上老君归天。</div></details>
+      </div>
+    </div>
+
+    <!-- 36-39 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-9"><span class="range-chip">三十六至三十九回</span><h3>乌鸡国降妖</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第三十六回</span>心猿正处诸缘伏 劈破傍门见月明</summary><div class="content">师徒四人来到宝林寺投宿，管家的僧官不愿接待，唐僧去求情，僧官以为他们是无良的和尚而出言数落。悟空以武力威胁，让宝林寺的和尚全都出来迎接，并为他们准备晚饭和房间。师徒在庭院赏月，唐僧思乡吟诗，悟空以月为喻，为其点明“见佛容易，返故田亦易”之理，唐僧解悟，满心欢喜。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第三十七回</span>鬼王夜谒唐三藏 悟空神化引婴儿</summary><div class="content">唐僧在禅堂梦见一个汉子，自称是乌鸡国国王：五年前国家干旱、民不聊生，来了一个全真道士祈风求雨，他便与道士结拜；三年前他与道士在御花园散步，被推入八角琉璃井中害死，道士变成国王模样占了王位。国王交给唐僧一个金厢白玉圭作为表记。唐僧惊醒，阶下真有一白玉圭。次日悟空变为白兔，将出城打猎的太子引入寺中，唐僧献上“立帝货”与白玉圭，请太子回去向母亲验证。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第三十八回</span>婴儿问母知邪正 金木参玄见假真</summary><div class="content">太子与母后经过对证，确认现今国王为妖道所变。夜晚，悟空哄骗八戒到御花园偷宝，在芭蕉树下找到已被掩埋的井。八戒下井，来到井龙王的水晶宫找到用定颜珠定住的国王尸身，并被悟空强迫将尸身背回寺中。八戒为报复悟空，挑唆唐僧念紧箍咒逼悟空将国王医活。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第三十九回</span>一粒金丹天上得 三年故主世间生</summary><div class="content">悟空向太上老君索得九转还魂丹救活国王。国王与师徒四人进朝倒换关文，朝堂上妖道身份败露，飞上云端与悟空激战，败退后变作唐僧，但因不会念紧箍咒而被识破。悟空要打死妖道，<span class="hl">文殊菩萨</span>赶来，说明因国王曾将自己御水河中浸了三日，故派遣坐骑来浸国王三年以报前恨。悟空收手，文殊菩萨带坐骑离开。</div></details>
+      </div>
+    </div>
+
+    <!-- 40-43 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-10"><span class="range-chip">四十至四十三回</span><h3>智取红孩儿，黑水河收妖</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第四十回</span>婴儿戏化禅心乱 猿马刀归木母空</summary><div class="content">唐僧师徒来到六百里钻头号山，山中枯松涧火云洞洞主圣婴大王<span class="hl">红孩儿</span>欲吃唐僧。红孩儿两次变作小童吊在树上呼救，最终骗得唐僧怜悯，悟空不得已背小童行走。红孩儿施法压住悟空，悟空将他肉身摔烂，红孩儿纵风将唐僧摄走。悟空从山神、土地处得知红孩儿是自己五百年前结拜的兄长牛魔王之子，欲借此关系向他讨还师父。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第四十一回</span>心猿遭火败 木母被魔擒</summary><div class="content">孙悟空与猪八戒来到火云洞，悟空说自己和牛魔王是结拜兄弟，让红孩儿放了唐僧。红孩儿不信，与悟空打斗，八戒相助，红孩儿不敌，从口鼻中喷出<span class="hl">三昧真火</span>烧退悟空、八戒。悟空请四海龙王降雨克制，不料火势更旺，悟空身受重伤。八戒去请观音菩萨，却被红孩儿假扮的观音骗入火云洞捉住。悟空变作苍蝇潜入洞中，听到红孩儿差人去请牛魔王的消息。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第四十二回</span>大圣殷勤拜南海 观音慈善缚红孩</summary><div class="content">悟空变作牛魔王进入火云洞，但在红孩儿的试探下露出破绽，只得离开。悟空前去请观音菩萨相助，观音借来托塔李天王的三十六把天罡刀，念咒将其变成莲台。观音用甘露在悟空手心写个“迷”字，叫悟空故意败落引红孩儿过来。红孩儿中计，用枪刺观音，观音故意丢下莲台逃走，红孩儿坐在台上，莲台变回天罡刀，将他钉在刀上无法动弹。红孩儿求饶后又想杀观音，却被戴上金箍儿，最终被观音收为<span class="hl">善财童子</span>。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第四十三回</span>黑河妖孽擒僧去 西洋龙子捉鼍回</summary><div class="content">师徒四人行至黑水河，黑水河怪变作撑船艄公载其渡河，中途将唐僧与八戒掳去要吃肉。沙僧进入黑水河与妖怪打斗，欲引妖怪上岸，妖怪未上当。悟空从黑水河神处得知，黑水河怪是西海龙王的<span class="hl">外甥鼍龙</span>，便前往西海。西海龙王派摩昂太子与悟空一起去拿鼍龙，鼍龙不听劝告，被摩昂太子制服并带回西海处置。师徒在黑水河神的帮助下渡河上路。</div></details>
+      </div>
+    </div>
+
+    <!-- 44-46 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-11"><span class="range-chip">四十四至四十六回</span><h3>车迟国斗法</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第四十四回</span>法身元运逢车力 心正妖邪度脊关</summary><div class="content">师徒四人行至车迟国，悟空先去探路，发现车迟国敬道灭僧，僧人都被罚做苦工。悟空变成道士，骗两个道士说要找回当和尚的亲戚，道士应允。悟空要带走全部和尚，道士不肯，悟空打死道士，解救了众僧。师徒借宿智渊寺，夜里悟空与八戒、沙僧来到<span class="hl">三清观</span>鼓风吹散道士之会，藏起正殿三清塑像，变为三清模样大吃供品，被一个小道士听见，禀告了三个妖怪道士。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第四十五回</span>三清观大圣留名 车迟国猴王显法</summary><div class="content">三个妖怪道士进入正殿查看，误将悟空三人当作降临的三清，于是叩拜祈求圣水。悟空等将尿当作圣水施与他们，戏耍道士后留名离开。第二天师徒倒换关文时，国王听信三个道士的谗言，让悟空等与道士赌胜求雨。虎力大仙先登坛弄法，召来风、云、雾诸神和四海龙王，却被悟空阻拦，无雨降下。悟空登坛，风雷大作，暴雨倾盆。虎力大仙不服，悟空便让龙王现出真身。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第四十六回</span>外道弄强欺正法 心猿显圣灭诸邪</summary><div class="content">求雨失败，三个道士不服，欲再斗法。虎力大仙与唐僧在高台比坐禅，鹿力大仙变出臭虫咬唐僧，悟空将虫驱走后变成蜈蚣叮咬虎力大仙，使他跌下高台落败。鹿力大仙要比隔板猜物，悟空使计将柜中的宫衣、桃子、道童分别变成破衣服、桃核、和尚，令唐僧获胜。虎力大仙要比砍头，悟空被砍头后马上又长出一颗头来；虎力大仙被砍头时，悟空变出黄狗把头叼走，虎力大仙现出黄毛虎原形死亡。鹿力大仙要比剖腹剜心，悟空顺利完成，鹿力大仙在剖腹时被悟空变出的老鹰叼走五脏心肝，现出白毛角鹿原形死亡。羊力大仙要比下油锅，用冷龙把油变冷，悟空让龙王捉走冷龙，羊力大仙被烫死。国王醒悟，恭送唐僧师徒出城。</div></details>
+      </div>
+    </div>
+
+    <!-- 47-49 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-12"><span class="range-chip">四十七至四十九回</span><h3>大战通天河</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第四十七回</span>圣僧夜阻通天水 金木垂慈救小童</summary><div class="content">师徒四人行至通天河，夜宿在陈姓老者家中，听说此地有一<span class="hl">灵感大王</span>，惯施甘雨，唯每年需吃一对童男童女，今年轮到陈家的女儿与侄子祭赛。于是悟空变作童男，八戒变作童女，在庙里等候灵感大王。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第四十八回</span>魔弄寒风飘大雪 僧思拜佛履层冰</summary><div class="content">灵感大王来到庙里，见悟空变的童男伶俐，便要先吃童女。八戒现出原形，用九齿钉耙打妖怪，妖怪被打下两片鱼鳞，逃回水宫。斑衣鳜婆为妖怪出谋划策，用冻结通天河之计抓住唐僧，将其藏于水宫石匣之中。悟空三人回到陈家整理一番，便前去寻师擒怪。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第四十九回</span>三藏有灾沉水宅 观音救难现鱼篮</summary><div class="content">孙悟空变成虱子贴在猪八戒耳朵上，与八戒、沙僧一同下河。到了妖怪宫中，悟空变成虾婆找到唐僧；悟空让八戒、沙僧将妖怪引出水面，抡棒便打，妖怪打不过便逃跑潜入水中不出。悟空请来观音菩萨，菩萨用竹篮收服妖怪，言明那怪是自己池中<span class="hl">金鱼走脱成精</span>。河中老鼋驮唐僧师徒过河，并托唐僧去西天问佛祖自己几时得脱本壳、可得一个人身，唐僧答应。</div></details>
+      </div>
+    </div>
+
+    <!-- 50-52 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-13"><span class="range-chip">五十至五十二回</span><h3>金兜山降青牛精</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第五十回</span>情乱性从因爱欲 神昏心动遇魔头</summary><div class="content">师徒四人来到金兜山前又饿又渴，悟空用金箍棒画一阻妖之圈，嘱咐唐僧等在圈内不要离开，便独自去化斋。唐僧三人等候得不耐烦，出圈前行，误入独角兕大王点化的楼宅，八戒、沙僧私穿宅中之背心，导致三人被抓。悟空忙赶去与妖魔交战，却被妖魔抛出一个圈子，将金箍棒套去。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第五十一回</span>心猿空用千般计 水火无功难炼魔</summary><div class="content">悟空败阵后上天查访妖怪来历无果，先后请来托塔李天王父子、火德星君、水德星君等助战，皆未取胜，诸位天神的兵器也被套走。悟空用毫毛变出三五十只小猴打妖魔，又被妖魔的圈子套走。悟空变作苍蝇飞入洞中，拿回金箍棒一路打了出去。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第五十二回</span>悟空大闹金兜洞 如来暗示主人公</summary><div class="content">悟空变成促织入洞，放火烧洞并拿回诸神被套去的兵器。诸神再次力战兕怪，又被兕怪使圈子将兵器套走。悟空前往西天请教如来，如来遣十八罗汉助悟空降妖亦失败。降龙、伏虎二罗汉受如来嘱咐暗示悟空去请太上老君。悟空发现太上老君的坐骑青牛不见了，太上老君随悟空前去降妖。青牛精被降服，圈子<span class="hl">“金刚琢”</span>也被太上老君收回。</div></details>
+      </div>
+    </div>
+
+    <!-- 53-55 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-14"><span class="range-chip">五十三至五十五回</span><h3>女儿国奇遇</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第五十三回</span>禅主吞餐怀鬼孕 黄婆运水解邪胎</summary><div class="content">唐僧与八戒因饮了西梁女国<span class="hl">子母河</span>的河水而有孕。悟空前往解阳山破儿洞取落胎泉水，破儿洞的如意真仙因其侄红孩儿之事而生怨恨，拒绝给落胎泉水。悟空让沙僧趁自己诱开如意真仙之时取走泉水。唐僧、八戒饮水解胎。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第五十四回</span>法性西来逢女国 心猿定计脱烟花</summary><div class="content">师徒四人进入西梁女国，国王愿以一国之富招唐僧为夫。悟空让唐僧假意应承下来。师徒觐见女王，女王设宴款待，宴后倒换关文，差悟空三人前往西天取经。唐僧邀女王同乘龙车出城为三个徒弟送行，并趁机与徒弟们共同西行。将要离开时，路旁忽闪出一女子，弄旋风摄走唐僧。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第五十五回</span>色邪淫戏唐三藏 性正修持不坏身</summary><div class="content">悟空三人追赶至毒敌山琵琶洞。悟空变蜜蜂进入山洞察看，正逢女妖挑逗唐僧，悟空现身与妖怪打斗，被扎了头部，负痛败阵而走。夜晚，女妖百般引诱唐僧，唐僧不从。第二天，悟空等再去妖洞，八戒被扎了嘴。观音菩萨让悟空请来天神昴日星官，星官治好八戒、悟空之伤，又让妖怪<span class="hl">母蝎子精</span>现了原形，蝎子精死在坡前。</div></details>
+      </div>
+    </div>
+
+    <!-- 56-58 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-15"><span class="range-chip">五十六至五十八回</span><h3>真假美猴王</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第五十六回</span>神狂诛草寇 道昧放心猿</summary><div class="content">唐僧被一伙强盗吊在树上，悟空救下唐僧，打死两个强盗头子。当晚师徒四人投宿一老者家，老者之子也是强盗，夜晚回家发现唐僧师徒便欲谋财害命。老者报信让唐僧师徒离开，强盗追来被悟空打杀，老者之子被悟空割下头。唐僧大惊，念起紧箍咒并赶走了悟空。（<span class="hl">第三次被赶走</span>）</div></details>
+        <details class="chapter"><summary><span class="ch-no">第五十七回</span>真行者落伽山诉苦 假猴王水帘洞誊文</summary><div class="content">悟空驾云离开，思量后返回告饶，唐僧不允，悟空便到观音菩萨处诉苦。唐僧三人继续赶路，八戒出去找水许久不归，沙僧便去寻八戒。假悟空趁机打倒唐僧，抢走包袱。沙僧到花果山讨要包袱，假悟空不给，并声称自己将去西天取经，沙僧便去南海拜见观音菩萨。观音告知沙僧，抢包袱的是个假悟空，并遣悟空和沙僧同去花果山。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第五十八回</span>二心搅乱大乾坤 一体难修真寂灭</summary><div class="content">悟空与沙僧来到花果山，果见假悟空高坐石台之上。悟空与假悟空打斗起来，沙僧难辨真假，只得回唐僧处回复。真假悟空到南海观音菩萨处，菩萨辨不出真假；到天宫，照妖镜也不分真假；到唐僧处也难以分辨。真假悟空又到幽冥界，地藏王菩萨让谛听兽听真假，谛听不敢明说，只让真假猴王去如来佛祖处。如来辨别出假悟空乃是<span class="hl">六耳猕猴</span>，用金钵盂罩住，悟空将其打死。如来派观音菩萨送悟空回到取经团队。</div></details>
+      </div>
+    </div>
+
+    <!-- 59-61 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-16"><span class="range-chip">五十九至六十一回</span><h3>三调芭蕉扇</h3></div>
+      <div class="arc-body">
+        <details class="chapter" open><summary><span class="ch-no">第五十九回</span>唐三藏路阻火焰山 孙行者一调芭蕉扇</summary><div class="content">师徒四人遇火焰山受阻无法前行。悟空由老者处得知铁扇仙的芭蕉扇可灭火，从樵夫处得知铁扇仙即牛魔王之妻、红孩儿之母<span class="hl">罗刹女</span>。罗刹女因其子红孩儿之事对悟空心生怨恨，用芭蕉扇将悟空扇到五万里外的<span class="hl">小须弥山灵吉菩萨</span>处。悟空从灵吉菩萨处得到定风丹后再去借扇，罗刹女扇不动悟空，便慌忙回洞。悟空变成虫子入洞，飞到茶水中被罗刹女饮下，在腹内翻腾，罗刹女只得将扇子借给悟空。悟空扇火不熄反而更盛，方知扇子是假的。</div></details>
+        <details class="chapter" open><summary><span class="ch-no">第六十回</span>牛魔王罢战赴华筵 孙行者二调芭蕉扇</summary><div class="content">悟空听从土地神之言，前往积雷山摩云洞寻找入赘到玉面公主家的牛魔王。牛魔王怒而与悟空打斗，不分胜负。此时有朋友请牛魔王赴会，牛魔王罢战赴宴，悟空偷偷骑走牛魔王的避水金睛兽，变作牛魔王去芭蕉洞骗取铁扇公主交出扇子。牛魔王得知后十分恼怒，追赶夺走扇子的悟空。</div></details>
+        <details class="chapter" open><summary><span class="ch-no">第六十一回</span>猪八戒助力败魔王 孙行者三调芭蕉扇</summary><div class="content">牛魔王变成八戒将扇子夺回，悟空与牛魔王激战，八戒赶来助战。天上众神与如来处的金刚助悟空降伏牛魔王，牛魔王皈依佛门，罗刹女隐姓修行。悟空扇灭火焰山，将扇子归还罗刹女，师徒四人继续西行。</div></details>
+      </div>
+    </div>
+
+    <!-- 62-63 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-17"><span class="range-chip">六十二至六十三回</span><h3>祭赛国除妖</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第六十二回</span>涤垢洗心惟扫塔 缚魔归正乃修身</summary><div class="content">师徒四人行至祭赛国，得知金光寺塔上佛宝被偷，寺中和尚蒙受冤屈。唐僧因有誓愿，晚间与悟空去扫塔，悟空在塔中捉住两个巡塔小妖，得知偷宝之贼乃<span class="hl">万圣龙王</span>与其女婿九头驸马。悟空让两个小妖向国王讲明实情，国王赦免金光寺和尚，并宴请唐僧师徒。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第六十三回</span>二僧荡怪闹龙宫 群圣除邪获宝贝</summary><div class="content">悟空与八戒到乱石山碧波潭擒妖。悟空与九头怪打斗，九头怪现出原形将八戒抓住。悟空救脱八戒，八戒大闹龙宫，悟空打死万圣龙王。二郎神与梅山六兄弟狩猎经过此地，悟空请二郎神帮助降妖。九头怪被哮天犬咬下一个头后逃走，悟空拿回佛宝，教龙婆看塔。金光寺改名为<span class="hl">“伏龙寺”</span>。</div></details>
+      </div>
+    </div>
+
+    <!-- 64-67 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-18"><span class="range-chip">六十四至六十七回</span><h3>荆棘岭除树精 · 小雷音寺降妖 · 七绝山除蟒蛇精</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第六十四回</span>荆棘岭悟能努力 木仙庵三藏谈诗</summary><div class="content">师徒四人行至荆棘岭上，一自称荆棘岭土地的老者化作阴风将唐僧摄去木仙庵。那老者同另外三老者是柏、桧、竹、松之精。唐僧在木仙庵中与老者及其他三个老者谈诗说禅。杏仙女前来要与唐僧结亲，众树精劝诱唐僧。众徒寻来，树精化为树木，八戒将树全部筑倒。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第六十五回</span>妖邪假设小雷音 四众皆遭大厄难</summary><div class="content">师徒四人到得一处寺院，名为<span class="hl">“小雷音寺”</span>。唐僧不听悟空劝告入寺参拜，被妖怪抓住，悟空也被收在一副金铙内。悟空无法脱出金铙，金头揭谛前往玉帝处请来二十八宿，亢金龙用角沿铙缝钻入，救出悟空。悟空打碎金铙。妖怪又用一条旧白布搭包儿将悟空等人擒住。悟空使法术与众人逃脱，妖怪又用搭包儿将唐僧、二十八宿等抓回，悟空逃走，去请武当山荡魔天尊来搭救。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第六十六回</span>诸神遭毒手 弥勒缚妖魔</summary><div class="content">荡魔天尊派出五大神龙及龟、蛇二将相助，五龙、二将也被妖怪用搭包儿抓走。悟空又到盱眙山请来小张太子和四大神将，四将与太子又被妖魔装入搭包儿。悟空正凄惨时，<span class="hl">弥勒佛</span>忽然降临，称那怪是自己司磬的黄眉童儿变的。弥勒佛与悟空设计降伏妖怪，诸神得救，唐僧师徒继续西行。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第六十七回</span>拯救驼罗禅性稳 脱离秽污道心清</summary><div class="content">师徒四人行至七绝山，在驼罗庄李姓老者家中住宿。老者诉说妖怪之事，请悟空等人降妖。悟空与八戒打死妖怪<span class="hl">红鳞大蟒</span>，为驼罗庄除了祸害。八戒变成一只巨大的猪在恶臭难闻的稀柿胡同拱出一条大路，方便唐僧等人前行上路，驼罗庄人担饭相送。唐僧一行翻越七绝山。</div></details>
+      </div>
+    </div>
+
+    <!-- 68-71 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-19"><span class="range-chip">六十八至七十一回</span><h3>朱紫国降妖</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第六十八回</span>朱紫国唐僧论前世 孙行者施为三折肱</summary><div class="content">师徒四人到达朱紫国，唐僧入宫倒换关文，悟空见朱紫国国王求医的皇榜便揭了下来，偷偷塞在八戒怀中。太监找到八戒，八戒领众人到会同馆寻悟空。悟空入宫为国王治病，国王害怕悟空面貌而不肯见面，悟空提出<span class="hl">悬丝诊脉</span>的方法。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第六十九回</span>心主夜间修药物 君王筵上论妖邪</summary><div class="content">悟空悬丝诊脉得出国王乃是“双鸟失群”之症，国王大喜，命医官给悟空药材配药。悟空与八戒、沙僧半夜用大黄、巴豆、锅灰、马尿配出三个药丸，名唤<span class="hl">乌金丹</span>，让国王配着雨水服下。国王服药后病愈，设宴款待唐僧师徒，自言病起于三年前金圣宫娘娘被妖怪掳走之时。国王建了一座避妖楼，一行人欲去看那避妖楼，恰好妖怪现身避妖楼，悟空跳向空中欲擒妖怪。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第七十回</span>妖魔宝放烟沙火 悟空计盗紫金铃</summary><div class="content">悟空喝问妖怪是何来路，妖怪自报家门，乃是麒麟山獬豸洞赛太岁大王的先锋。妖怪打不过悟空，落荒而逃。悟空带着金圣宫娘娘的心爱之物变作小妖进入妖洞，向金圣宫娘娘说明来意，让她哄骗妖怪将三个<span class="hl">紫金铃</span>交与她保管。悟空趁机将紫金铃盗走，却不小心晃动了金铃使其迸出烟火黄沙，妖怪发怒寻铃，悟空丢了金铃变作苍蝇躲藏起来。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第七十一回</span>行者假名降怪犼 观音现象伏妖王</summary><div class="content">悟空让金圣宫娘娘哄骗妖怪吃酒，变作侍女春娇用假金铃换了真金铃。悟空用假名激妖怪出战，二人不分胜负，妖怪回洞中拿了假紫金铃，却被悟空用真紫金铃摇出烟、沙、火，使那怪走投无路。观音菩萨赶来洒甘露救火，救下妖怪，原来妖怪乃是观音的坐骑<span class="hl">金毛犼</span>。因报国王射伤孔雀大明王菩萨子女之恨，来此拆散国王鸾凤。紫阳真人解去金圣宫娘娘身上的毒刺，帝后得以团圆。</div></details>
+      </div>
+    </div>
+
+    <!-- 72-73 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-20"><span class="range-chip">七十二至七十三回</span><h3>盘丝洞受难</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第七十二回</span>盘丝洞七情迷本 濯垢泉八戒忘形</summary><div class="content">师徒四人行至一座庵林，唐僧执意去化斋，不料误入<span class="hl">盘丝洞</span>，被七个女蜘蛛精抓住吊在梁上。悟空叫来土地问出妖怪的来历，并得知她们要去濯垢泉洗澡。悟空怕低了名头而未打杀七个女妖，只变作一只饿老鹰叼走女妖衣服，将她们困在水里。八戒得知后独自去打女妖，变成鲇鱼戏耍女妖，后现了本相欲打女妖，却被女妖用丝篷罩住。女妖们回洞穿上旧衣服，并命七个干儿子去击退悟空等。悟空打死七个小妖，救了唐僧，烧了盘丝洞。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第七十三回</span>情因旧恨生灾毒 心主遭魔幸破光</summary><div class="content">师徒四人行至黄花观，观中道士与蜘蛛精是师兄妹，蜘蛛精挑唆道士害唐僧师徒。道士在茶中下毒，毒倒唐僧等，唯悟空未喝茶。悟空怒而与道士打斗，蜘蛛精帮忙击退悟空。悟空使法术抓住七个蜘蛛精，逼迫道士放出唐僧等，道士不从，悟空将蜘蛛精打死。道士露出一千只眼放出金光，悟空被困，后变作穿山甲逃出。<span class="hl">黎山老姆</span>变作妇人指点悟空去紫云山千花洞请毗蓝婆菩萨收妖，毗蓝婆菩萨用一根绣花针破了金光、定住道士，并送解毒丹救了唐僧等人。道士现出真身，乃是七尺长的<span class="hl">蜈蚣精</span>。悟空烧了黄花观，唐僧师徒放马西行。</div></details>
+      </div>
+    </div>
+
+    <!-- 74-77 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-21"><span class="range-chip">七十四至七十七回</span><h3>狮驼岭斗三魔</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第七十四回</span>长庚传报魔头狠 行者施为变化能</summary><div class="content">师徒四人行至一座高山前，太白金星变作老者向他们报信说山中妖怪凶猛。悟空进山打探，遇到巡山小妖小钻风，从小钻风口中得知山中三个妖王的本领。悟空打死小钻风，自己变作小钻风进入狮驼洞，向众小妖说孙悟空正在石崖上磨一根大杠子准备打杀妖魔，吓散了狮驼洞前营的诸多小妖。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第七十五回</span>心猿钻透阴阳窍 魔王还归大道真</summary><div class="content">悟空进入洞中，见到三个妖王，乃是<span class="hl">青毛狮怪、黄牙象怪、大鹏雕</span>。悟空变出苍蝇戏弄妖怪，不小心露出原形被识破，大鹏雕将悟空收入阴阳二气瓶中。悟空将观音菩萨赐予的三根毫毛变作金刚钻、竹片、棉绳，做成篾片弓将宝瓶钻出眼儿逃脱。悟空带着八戒与妖怪打斗，悟空被青毛狮怪吞入腹中，八戒钻入草里逃脱。悟空在青毛狮怪肚子中折腾，妖怪疼痛不已。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第七十六回</span>心神居舍魔归性 木母同降怪体真</summary><div class="content">青毛狮怪受不了悟空在他肚子里折腾而求饶，大鹏雕用激将法激悟空出来。悟空用毫毛变成绳子系在妖精心肝上，自己牵着另一端出去，妖怪刚要打悟空，悟空便拉紧绳，妖怪只好告饶。悟空让八戒迎战黄牙象怪，八戒被擒。悟空假称是勾司人，戏耍八戒一番后将他救出。悟空与八戒将黄牙象怪擒住，黄牙象怪求饶并允诺送唐僧师徒过山。三个妖怪设下计谋，假意恭送唐僧，到达狮驼国城池时，三个妖怪一起袭击悟空三人，小妖怪趁机将唐僧掳入城中。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第七十七回</span>群魔欺本性 一体拜真如</summary><div class="content">悟空三人与妖怪打斗多时，八戒、沙僧先后被擒，悟空欲脱身却被大鹏雕赶上捉住。妖怪命众小妖将师徒四人抬上蒸笼蒸，悟空使法术救了唐僧、八戒、沙僧，四人翻墙逃脱时又被惊醒的妖怪发现，悟空独自脱身。妖怪将唐僧关进铁柜，散布谣言称已将唐僧吃了。悟空信以为真，伤心至极，前往如来处诉苦。如来道出妖怪来历，与文殊、普贤菩萨下山同去收妖。文殊、普贤分别收服坐骑青狮怪、白象怪，如来收服了<span class="hl">大金翅雕</span>。悟空救出唐僧等人。</div></details>
+      </div>
+    </div>
+
+    <!-- 78-79 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-22"><span class="range-chip">七十八至七十九回</span><h3>比丘国收妖</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第七十八回</span>比丘怜子遣阴神 金殿识魔谈道德</summary><div class="content">师徒四人来到比丘国（又名小子城），见每户人家门口都放着一个鹅笼。从驿丞处得知国王因宠幸美后而身体病弱，国丈献上药方，需用一千一百一十一个<span class="hl">小儿的心肝</span>做药引。唐僧不忍心，悟空命土地众神将鹅笼全部摄走。悟空变作虫子随唐僧入朝倒换关文，看出国丈是个妖邪。国丈因鹅笼被摄走失去药引，便唆使国王用唐僧的心做药引。悟空将唐僧变作自己的模样留在驿馆，自己则变作唐僧随宫中锦衣官入宫。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第七十九回</span>寻洞擒妖逢老寿 当朝正主救婴儿</summary><div class="content">悟空进入宫中，自己剖开腹皮掏出了许多心，但没有国丈要的黑心。悟空现出原身，国丈抽身欲逃却被拦住，二人在空中打斗。国丈不敌，带上美后逃脱。国王得知国丈是妖怪，忙请唐僧入朝，宫人请求悟空帮忙降妖。悟空携八戒去寻妖怪的清华庄，与妖怪打斗，<span class="hl">南海寿星</span>赶来救下妖怪，称妖怪是其坐骑白鹿。八戒打死美后，原来是一只白面狐狸。悟空、八戒与寿星回到比丘国说明事由，回城令诸神送归小儿。国王设宴款待，寿星给了国王三个枣治病。比丘国人热情欢送唐僧师徒离城。</div></details>
+      </div>
+    </div>
+
+    <!-- 80-83 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-23"><span class="range-chip">八十至八十三回</span><h3>陷空山遇老鼠精</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第八十回</span>姹女育阳求配偶 心猿护主识妖邪</summary><div class="content">唐僧师徒来到一处黑松林，路遇一个被绑在树上的女子呼救。唐僧欲救下女子，悟空认出女子是妖怪而劝阻，唐僧只好作罢。女子再次呼救，用风吹在唐僧耳内，唐僧实在不忍心，于是和八戒回至林中将她救下。几人行至镇海禅林寺，在寺中歇下。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第八十一回</span>镇海寺心猿知怪 黑松林三众寻师</summary><div class="content">唐僧因身体不适无法赶路，在镇海禅林寺休养了三日。悟空拿钵盂取水给唐僧解渴，偶然碰见寺中和尚哽咽悲啼，查问得知三日内寺中被妖怪吃了六个和尚。深夜，悟空变作小和尚在佛殿念经，一个貌美女子来殿中勾引他。悟空假意应承，趁机打那女妖，女妖用假分身顶替，并将唐僧掳走。土地、山神告知悟空，唐僧是被<span class="hl">陷空山无底洞</span>中的妖怪摄走了。悟空、八戒、沙僧驾云来到陷空山，悟空让八戒前去打探。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第八十二回</span>姹女求阳 元神护道</summary><div class="content">八戒从两个女妖处探知唐僧被囚在陷空山无底洞中，且妖怪要与唐僧成亲。悟空进入无底洞中，变成苍蝇来到唐僧跟前，与唐僧商量自己变成虫儿混在酒中让女妖怪吞下，但未能成功。悟空无奈之下变作饿老鹰掀翻桌席飞出洞。悟空变成苍蝇再次进洞，让唐僧哄骗妖怪吃下自己变成的红桃，悟空在妖怪肚子里拳打脚踢。妖怪禁不止悟空在肚腹内折腾，答应悟空亲自将唐僧背出无底洞。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第八十三回</span>心猿识得丹头 姹女还归本性</summary><div class="content">妖怪将唐僧背出洞外，悟空从她肚腹中出来便打妖怪。女妖不敌，趁机化作清风逃回无底洞，并将落单的唐僧再次掇走。悟空再次进入无底洞寻找却不见人影，但见妖怪供奉着李天王父子的牌位，便带上牌位上天帝处状告李天王纵女为妖。哪吒禀告李天王实情：那妖怪乃是当年偷食如来香花宝烛的<span class="hl">金鼻白毛老鼠精</span>，如来差遣李天王父子捉拿她，被饶了性命后拜李天王为父、哪吒为兄。李天王遂与哪吒亲自下界将妖怪捉住，带回天庭发落。</div></details>
+      </div>
+    </div>
+
+    <!-- 84-86 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-24"><span class="range-chip">八十四至八十六回</span><h3>灭法国劝善 · 隐雾山除豹子精</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第八十四回</span>难灭伽持圆大觉 法王成正体天然</summary><div class="content">师徒四人来到灭法国，得知灭法国杀僧人。唐僧惊恐不安，悟空偷偷潜入城中偷来衣服、头巾等，师徒四人扮作贩马商人入城投宿。夜间师徒四人为求安全，睡在店家的大柜子中。店中伙计因听见悟空说有很多银两而生歹意，与强盗合谋抢出柜子，不料被官军拦住，强盗丢下柜子逃走。官军将柜子封了，打算第二日启奏国王定夺。唐僧埋怨悟空，悟空深夜潜入皇宫，将国王及宫中之人、朝臣的头发全部剃光。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第八十五回</span>心猿妒木母 魔主计吞禅</summary><div class="content">第二天国王上朝，群臣禀明头发被剃一事，国王决定不再杀和尚。官军将大柜子抬上朝堂，师徒四人从柜子中走出，国王以礼相待，将灭法国改名为<span class="hl">钦法国</span>。师徒四人出城西行，来到一处高山，悟空打探后发现山中确实有妖怪。悟空哄骗八戒去化斋，八戒遇到妖怪并与之打斗，悟空前来助阵，妖怪败退。小妖献“分瓣梅花计”助妖怪掳走唐僧。唐僧在妖洞中遇到了同样被绑的樵夫，心生同病相怜之感。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第八十六回</span>木母助威征怪物 金公施法灭妖邪</summary><div class="content">悟空三人寻到妖精住处——隐雾山折岳连环洞，八戒举钯将洞门打了一个窟窿。小妖献计用柳树根变作唐僧的头唬骗悟空三人，被悟空识破；妖怪又用一个真人头假冒唐僧的人头，悟空等信以为真，埋了人头筑起坟冢。悟空变成老鼠从暗沟潜入洞中，得知唐僧没死，使瞌睡虫令洞中妖怪昏睡后救出唐僧与樵夫。悟空又回洞绑来妖怪，烧了妖洞，八戒一钯将妖怪打死，原来那妖怪是只<span class="hl">艾叶花皮豹子精</span>。樵夫为报答救命之恩请唐僧师徒到家中，用野菜招待，饭后师徒继续西行。</div></details>
+      </div>
+    </div>
+
+    <!-- 87-90 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-25"><span class="range-chip">八十七至九十回</span><h3>凤仙郡求雨 · 玉华县传艺</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第八十七回</span>凤仙郡冒天止雨 孙大圣劝善施霖</summary><div class="content">唐僧师徒到达天竺国的凤仙郡。凤仙郡连年干旱无雨，民不聊生。郡侯张榜重金求祈雨贤哲，悟空揽下求雨差事，念咒语唤来龙王，龙王让悟空求玉帝旨意降雨。悟空到玉帝处得知三年前郡侯行为不端而惹怒玉帝，玉帝立米山、面山、黄金大锁于披香殿，须鸟啄尽米、狗舔尽面、灯焰燎断锁梃才可降雨。悟空回去喝问郡侯，说明玉帝所立之事，劝郡侯及一郡之人向善。众人皆皈依向善，三事倒断，玉帝下旨降雨。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第八十八回</span>禅到玉华施法会 心猿木母授门人</summary><div class="content">师徒四人到达玉华县，前往玉华王府倒换关文。玉华王见悟空、八戒、沙僧三人面貌丑恶而心中惊恐，三个小王子认为悟空三人是妖怪，拿起兵器要与他们较量。悟空三人在暴纱亭耍了耍本领，众人皆拜为神人，三位小王子拜悟空三人为师。第二日行过拜师礼，悟空将仙气吹入三位王子心腹中，王子们如脱胎换骨。三位王子命工匠仿照兵器另造兵器，不料夜间一个妖精被兵器之光吸引，将兵器全部收走。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第八十九回</span>黄狮精虚设钉钯宴 金木土计闹豹头山</summary><div class="content">王子们见失去了三样兵器，十分惊恐。悟空知是妖怪作祟，前往豹头山，从小妖口中得知妖怪要买猪羊开钉钯会。悟空与八戒变作小妖，沙僧装作贩猪羊的客人入山，得知那妖怪乃是<span class="hl">黄狮精</span>，派小妖邀请祖翁九灵元圣赴宴。兄弟入洞拿回兵器后大闹妖洞，黄狮精败阵后逃至竹节山九曲盘桓洞九灵元圣处。悟空三人烧了黄狮精的洞府。九灵元圣率领猱狮、雪狮、狻猊、白泽、伏狸、抟象，直奔州城去找悟空等人报仇。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第九十回</span>师狮授受同归一 盗道缠禅静九灵</summary><div class="content">悟空三人与众妖大战，八戒被擒，猱狮、白泽被悟空拿住。第二日九灵元圣设计将唐僧与玉华王父子捉住，悟空打死黄狮精，牢牢拴锁了六狮。悟空、沙僧前往竹节山，九灵元圣为报黄狮精之仇捉住悟空、沙僧，悟空趁九灵元圣歇息时逃走。悟空从土地处得知九灵元圣的来历，便去东极妙岩宫请<span class="hl">太乙救苦天尊</span>降妖。</div></details>
+      </div>
+    </div>
+
+    <!-- 91-92 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-26"><span class="range-chip">九十一至九十二回</span><h3>金平府除犀牛怪</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第九十一回</span>金平府元夜观灯 玄英洞唐僧供状</summary><div class="content">师徒四人来到金平府慈云寺。正值元宵节，师徒四人进城看灯，在金灯桥上看到一千五百斤酥合香油，众僧说这是供奉给佛爷的。忽然空中风声作响，现出三位佛身，唐僧倒身下拜，却被妖怪摄走。悟空循着踪迹追赶，遇到四值功曹，得知妖怪乃是青龙山玄英洞的<span class="hl">辟寒大王、辟暑大王、辟尘大王</span>，年年假扮佛像骗取酥合香油。悟空在妖洞前叫阵，三个妖怪出洞迎战，悟空寡不敌众。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第九十二回</span>三僧大战青龙山 四星挟捉犀牛怪</summary><div class="content">悟空变作萤火虫飞入玄英洞中解救唐僧，被妖怪发现后不得已留下唐僧独自出去。悟空三人与妖怪打斗，八戒、沙僧被擒。悟空上天宫寻求帮助，在西天门外遇见太白金星，金星指点悟空请旨让四木禽星下界降妖。悟空与角木蛟、斗木獬、奎木狼、井木犴降妖，三个犀牛怪慌忙逃往西海，摩昂太子助他们捉住辟尘，井木犴将辟寒咬死，辟暑被角木蛟捉住，三个犀牛怪全都被除掉。</div></details>
+      </div>
+    </div>
+
+    <!-- 93-95 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-27"><span class="range-chip">九十三至九十五回</span><h3>天竺国收玉兔精</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第九十三回</span>给孤园问古谈因 天竺国朝王遇偶</summary><div class="content">师徒四人来到布金禅寺，受到寺中僧人的热情款待。唐僧在寺中给孤园基址见到一名女子，寺中方丈说明女子自称天竺国公主，入寺至今，请求唐僧入国中打探。唐僧师徒进入天竺国，国中公主正抛绣球招驸马。悟空因方丈的嘱托劝唐僧去看公主真假，那公主乃是妖邪所变，欲与唐僧结偶，便将绣球抛在唐僧头上。唐僧被逼迫与公主成亲，悟空、八戒、沙僧三人受诏入宫。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第九十四回</span>四僧宴乐御花园 一怪空怀情欲喜</summary><div class="content">国王将婚期定在该月十二日，唐僧与悟空等留在宫中歇息。国王在御花园设素宴款待唐僧师徒，唐僧与国王吟诗，国王大喜。到十二日这天，公主劝说国王送悟空等人出城西行，悟空假意接受，施法变作蜜蜂进入宫中，落在唐僧帽上，保护唐僧。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第九十五回</span>假合真形擒玉兔 真阴归正会灵元</summary><div class="content">悟空认出公主是假的，当即现身揪住公主就骂，妖精见状取来兵器与悟空打斗，妖精不敌，败退至一山洞中。悟空回到宫中，将假公主一事向国王言明，随后到山中寻找妖精。悟空在土地、山神的引领下找到妖精，欲打死妖精，却被<span class="hl">太阴星君</span>拦住，言明妖精乃是广寒宫捣药的<span class="hl">玉兔</span>。悟空与太阴星君一起到国王处说明因果缘由，悟空领国王寻回真公主。国王感激不尽，依悟空之言将国中百脚山上的蜈蚣铲除，将百脚山改名为“宝华山”。</div></details>
+      </div>
+    </div>
+
+    <!-- 96-97 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-28"><span class="range-chip">九十六至九十七回</span><h3>地灵县救寇员外</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第九十六回</span>寇员外喜待高僧 唐长老不贪富贵</summary><div class="content">师徒四人来到铜台府地灵县，县中寇员外许愿斋僧，门前立<span class="hl">“万僧不阻”</span>之牌，唐僧师徒受到寇员外夫妻与其两个儿子寇梁、寇栋的热情招待。唐僧为寇员外做斋僧一万的圆满道场，寇员外盛情留唐僧师徒住了半月，见唐僧去意坚定，便设宴送唐僧等西行。师徒走了四五十里路后，天降大雨，便在大路旁的华光行院避雨歇息。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第九十七回</span>金酬外护遭魔蛰 圣显幽魂救本原</summary><div class="content">地灵县一伙强盗见寇员外送唐僧的阵仗大，见财起意，夜里抢劫寇家并将寇员外踢死。寇员外的妻子觉得是送唐僧师徒而惹出灾祸，心生恨意，因而陷唐僧师徒为盗贼，向官府递了状子。唐僧师徒路遇那伙强盗，悟空问明后将强盗吓走，夺回财物欲归还寇家，却被铜台府刺史派来的官兵赶上，抓回城里投入监牢。入夜，悟空变作蜢虫飞出，到寇家装作寇员外的鬼魂责怪妻子陷害唐僧，并让家人撤销递状；又飞到刺史家中，装作刺史死去的伯父责怪他不识好坏，让刺史释放唐僧；又装作浪荡游神，命地灵县官释放唐僧等人。悟空到幽冥界寻寇员外，得知寇员外在地藏王菩萨处。菩萨言寇员外阳寿已尽，因其行善，欲让他做个案长。悟空向菩萨说明缘由，菩萨为寇员外续十二年阳寿，寇员外死而复生。</div></details>
+      </div>
+    </div>
+
+    <!-- 98-100 -->
+    <div class="arc">
+      <div class="arc-head" id="arc-29"><span class="range-chip">九十八至一百回</span><h3>取经功成</h3></div>
+      <div class="arc-body">
+        <details class="chapter"><summary><span class="ch-no">第九十八回</span>猿熟马驯方脱壳 功成行满见真如</summary><div class="content">师徒四人来到灵山脚下的玉真观，金顶大仙接引他们上灵山。登至凌云渡，只有一座独木桥，唐僧和八戒不敢走桥过河，接引佛祖用无底之船渡师徒四人，唐僧脱去肉体凡胎。师徒来到雷音寺面见如来，如来命阿傩、伽叶二尊者传与经书，二尊者讨要人事未得，将<span class="hl">无字经书</span>传与唐僧。燃灯古佛命白雄尊者驾狂风将经书吹散，师徒始知经书无字，于是返回换经。如来言经不可白取，再命二尊者传经。唐僧将紫金钵盂当人事送给二尊者，尊者将五千零四十八卷经书传给唐僧。如来命八大金刚护送唐僧回东土大唐。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第九十九回</span>九九数完魔灭尽 三三行满道归根</summary><div class="content">观音菩萨看过唐僧师徒的灾难簿子，见还少一难，便令唐僧等人再生一难。金刚让唐僧师徒坠落下地，落在通天河处。河中老鼋驮师徒渡河，因唐僧忘记问如来老鼋的寿数，老鼋怒而将师徒甩进河中。师徒四人登上河岸，又遇阴魔弄一阵狂风夺经，四人奋力护经。天气转好，师徒回到陈家庄，庄上人家热情招待。师徒趁深夜离开，八大金刚前来护送。</div></details>
+        <details class="chapter"><summary><span class="ch-no">第一百回</span>径回东土 五圣成真</summary><div class="content">师徒四人回到长安，太宗以礼迎接。唐僧向太宗言明取经途中之事，太宗设宴尽乐，作《圣教序》答谢唐僧取经之功，请唐僧在雁塔寺诵经。八大金刚现身将师徒接回灵山，如来加升：唐僧为<span class="hl">旃檀功德佛</span>、悟空为<span class="hl">斗战胜佛</span>、八戒为<span class="hl">净坛使者</span>、沙僧为<span class="hl">金身罗汉</span>、白马为<span class="hl">八部天龙马</span>。白马在化龙池内化出真身，盘绕在擎天华表柱上，悟空亦脱了金箍。唐僧师徒俱得正果，《西游记》全书终。</div></details>
+      </div>
+    </div>
+
+    <div class="note">
+      <span class="ico">✦</span>
+      <p><b>复习提示：</b>点击每回标题可展开／收起该回情节；用「跳转到故事段落」下拉框可直达任一情节。重点回目（第 1—7 回大闹天宫、第 27 回三打白骨精、第 59—61 回三调芭蕉扇）已默认展开。建议先背「应考专题」的妖怪速查表、悟空成长线与「三」字情节，再结合人物「称谓变化」与逐回情节对照记忆。打印时会自动展开全部回目。</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-seal">— 取经功成 · 五圣成真 —</div>
+    <p>《西游记》知识点考点总结 · 七年级上册语文名著导读整理</p>
+    <p>内容整理自学习资料，仅供复习参考。</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="返回顶部">↑</button>
+
+<script>
+const progress = document.getElementById('progress');
+const toTop = document.getElementById('toTop');
+// 只把页内锚点当作导航目标；返回栏目等真实路径链接不参与滚动高亮。
+const navLinks = [...document.querySelectorAll('.topnav a')].filter(a => (a.getAttribute('href') || '').startsWith('#'));
+const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+
+function onScroll(){
+  const st = window.scrollY;
+  const h = document.documentElement.scrollHeight - window.innerHeight;
+  progress.style.width = (h > 0 ? (st/h*100) : 0) + '%';
+  toTop.classList.toggle('show', st > 500);
+  let cur = sections[0];
+  for (const s of sections){ if (s.getBoundingClientRect().top <= 140) cur = s; }
+  navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + (cur && cur.id)));
+}
+window.addEventListener('scroll', onScroll, {passive:true});
+onScroll();
+toTop.addEventListener('click', () => window.scrollTo({top:0,behavior:'smooth'}));
+
+document.querySelectorAll('[data-toggle]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const open = btn.dataset.toggle === 'open';
+    document.querySelectorAll('.arc .chapter').forEach(d => d.open = open);
+  });
+});
+
+// 二级锚点：跳转到指定故事段落
+const arcJump = document.getElementById('arcJump');
+if (arcJump){
+  arcJump.addEventListener('change', () => {
+    const target = document.getElementById(arcJump.value);
+    if (target){
+      target.scrollIntoView({behavior:'smooth',block:'start'});
+      history.replaceState(null,'','#'+arcJump.value);
+    }
+  });
+}
+
+// 打印前展开全部 details，确保纸面内容完整
+function expandAllForPrint(){
+  document.querySelectorAll('.arc .chapter').forEach(d => d.open = true);
+}
+window.addEventListener('beforeprint', expandAllForPrint);
+const mqPrint = window.matchMedia('print');
+if (mqPrint.addEventListener) mqPrint.addEventListener('change', e => { if (e.matches) expandAllForPrint(); });
+</script>
+</body>
+</html>

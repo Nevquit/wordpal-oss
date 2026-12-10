@@ -1,0 +1,51 @@
+# 词伴 WordPal · 单宿主机部署编排
+# 唯一公网入口是 nginx；API 的 8080 只在容器网络内，不映射宿主机端口。
+# 备案前可用非 80 端口访问：PUBLIC_PORT=8000 docker compose up -d
+# 备案完成后改为：PUBLIC_PORT=80 docker compose up -d
+
+services:
+  api:
+    build: ./backend
+    restart: unless-stopped
+    env_file: ./backend/.env
+    environment:
+      DATABASE_URL: sqlite+aiosqlite:////data/wordpal.db
+    volumes:
+      - wordpal-data:/data
+    # 容器内访问宿主机的代理（如 127.0.0.1:7897）时用 host.docker.internal:7897
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+    # 注意：这里刻意不写 ports，8080 绝不对外。
+
+  nginx:
+    image: nginx:alpine
+    restart: unless-stopped
+    ports:
+      - "${PUBLIC_PORT:-8000}:80"
+      - "443:443"
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./nginx-locations.conf:/etc/nginx/snippets/wordpal-locations.conf:ro
+      - /etc/letsencrypt:/etc/letsencrypt:ro
+      - ./index.html:/srv/wordpal/web/index.html:ro
+      - ./styles.css:/srv/wordpal/web/styles.css:ro
+      - ./css:/srv/wordpal/web/css:ro
+      - ./favicon.svg:/srv/wordpal/web/favicon.svg:ro
+      - ./js:/srv/wordpal/web/js:ro
+      - ./chinese:/srv/wordpal/chinese:ro
+      - ./history:/srv/wordpal/history:ro
+      - ./market:/srv/wordpal/market:ro
+      - ./admin:/srv/wordpal/admin:ro
+      - ./user-admin:/srv/wordpal/user-admin:ro
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  wordpal-data:

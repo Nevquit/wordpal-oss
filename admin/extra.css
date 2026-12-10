@@ -1,0 +1,167 @@
+/* 管理端专属样式：与学生端共用基础卡通视觉，但保持独立入口气质 */
+.admin-shell { min-height: 100vh; }
+.admin-top {
+  position: sticky; top: 0; z-index: 30;
+  padding: 12px 18px;
+  border-bottom: var(--line) solid var(--ink);
+  background: rgba(255, 249, 239, .94);
+  backdrop-filter: blur(8px);
+}
+.admin-top-inner { max-width: 1180px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.admin-brand { display: flex; align-items: center; gap: 10px; font-weight: 900; font-size: 18px; }
+.admin-brand .mascot { width: 46px; height: 46px; }
+.admin-port { font-size: 12px; font-weight: 900; padding: 6px 12px; background: var(--grape-soft); border: 2.5px solid var(--ink); border-radius: 999px; }
+.admin-main { max-width: 1180px; margin: 0 auto; padding: 24px 18px 60px; }
+.admin-hero {
+  position: relative; overflow: hidden;
+  display: flex; align-items: center; gap: 20px;
+  padding: 26px 30px; margin-bottom: 18px;
+  background: var(--mint-soft); border: var(--line) solid var(--ink);
+  border-radius: var(--radius); box-shadow: var(--shadow);
+}
+.admin-hero h1 { font-size: 28px; margin-bottom: 6px; }
+.admin-hero p { margin: 0; color: var(--ink-soft); font-weight: 600; }
+.admin-hero .mascot { width: 92px; height: 92px; flex: none; }
+.admin-hero .sticker { position: absolute; top: 14px; right: 22px; }
+.sticker.grape { background: var(--grape); color: #fff; }
+.admin-note {
+  margin-top: 14px; padding: 12px 14px; font-size: 13px; font-weight: 600;
+  background: var(--sky-soft); border: 2.5px solid var(--ink); border-radius: var(--radius-sm);
+}
+.target-box { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; }
+.target-box .input { flex: 1; min-width: 240px; }
+.target-status { margin-top: 10px; font-size: 13px; font-weight: 700; color: var(--ink-soft); }
+.batch-item {
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  padding: 12px 14px; margin-top: 10px;
+  border: 2.5px solid var(--ink); border-radius: var(--radius-sm); background: var(--paper);
+}
+.batch-item .batch-main { flex: 1; min-width: 180px; }
+.batch-item .batch-main b { display: block; }
+.batch-item .batch-main small { color: var(--ink-soft); font-weight: 600; }
+.admin-steps { display: grid; gap: 12px; }
+.admin-step { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; font-weight: 600; }
+.admin-step b { flex: none; width: 26px; height: 26px; display: grid; place-items: center; background: var(--sun); border: 2.5px solid var(--ink); border-radius: 9px; }
+@media (max-width: 720px) {
+  .admin-hero { padding: 20px; gap: 12px; }
+  .admin-hero .mascot { width: 68px; height: 68px; }
+  .admin-hero h1 { font-size: 22px; }
+  .admin-hero .sticker { position: static; margin-top: 8px; }
+}
+
+/* ===== 统一管理后台：登录门 + 顶栏 + 双模块 ===== */
+.console-login { min-height: 100vh; display: grid; place-items: center; padding: 24px; background: radial-gradient(circle at 20% 15%, #ffe9f0 0, transparent 40%), radial-gradient(circle at 85% 85%, #e3f6ff 0, transparent 45%), var(--cream); }
+.console-login-card { width: 100%; max-width: 440px; padding: 32px; background: var(--paper); border: var(--line) solid var(--ink); border-radius: var(--radius); box-shadow: var(--shadow); }
+.console-login-brand { display: flex; align-items: center; gap: 14px; margin-bottom: 24px; }
+.console-login-brand .mascot { width: 64px; height: 64px; flex: none; }
+.console-login-brand h1 { font-size: 24px; margin: 0 0 4px; }
+.console-login-brand p { margin: 0; color: var(--ink-soft); font-weight: 600; font-size: 14px; }
+.console-login-card .field { margin-bottom: 14px; }
+.console-login-actions { margin-top: 20px; display: flex; justify-content: center; }
+.console-login-actions .btn { width: 100%; }
+
+.console-shell { min-height: 100vh; }
+.console-top { position: sticky; top: 0; z-index: 30; padding: 10px 18px; border-bottom: var(--line) solid var(--ink); background: rgba(255, 249, 239, .95); backdrop-filter: blur(8px); }
+.console-top-inner { max-width: 1240px; margin: 0 auto; display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.console-brand { display: flex; align-items: center; gap: 8px; font-weight: 900; font-size: 17px; }
+.console-brand .mascot { width: 40px; height: 40px; }
+.console-nav { display: flex; gap: 8px; flex: 1; }
+.console-tab { padding: 8px 16px; font-weight: 900; font-size: 14px; cursor: pointer; border: 2.5px solid var(--ink); border-radius: 999px; background: var(--paper); }
+.console-tab.active { background: var(--grape); color: #fff; }
+.console-user { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 800; color: var(--ink-soft); }
+.console-main { max-width: 1240px; margin: 0 auto; padding: 20px 18px 60px; }
+
+/* 用户管理样式（从独立用户台并入） */
+.ua-toolbar { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 14px; }
+.ua-toolbar .input, .ua-toolbar .select { min-width: 150px; }
+.ua-toolbar .grow { flex: 1; }
+.ua-table-wrap { overflow-x: auto; border: var(--line) solid var(--ink); border-radius: var(--radius); background: var(--paper); box-shadow: var(--shadow-sm); }
+.ua-table { width: 100%; border-collapse: collapse; min-width: 760px; }
+.ua-table th, .ua-table td { padding: 12px 14px; text-align: left; border-bottom: 2px solid var(--ink-soft); font-size: 14px; }
+.ua-table th { background: var(--cream); font-weight: 900; white-space: nowrap; }
+.ua-table tr:last-child td { border-bottom: none; }
+.ua-table td .name-cell { font-weight: 900; }
+.ua-table td .sub-cell { font-size: 12px; color: var(--ink-soft); font-weight: 600; }
+.ua-table td .uid-cell { font-family: "SFMono-Regular", Consolas, monospace; letter-spacing: .3px; }
+.badge.user { background: var(--mint-soft); }
+.badge.admin { background: var(--grape-soft); }
+.badge.active { background: var(--mint-soft); }
+.badge.disabled { background: var(--coral-soft); }
+.badge.class { background: var(--sun-soft); }
+.badge { display: inline-block; padding: 3px 10px; font-size: 12px; font-weight: 900; border: 2.5px solid var(--ink); border-radius: 999px; white-space: nowrap; }
+.ua-actions { display: flex; gap: 6px; flex-wrap: wrap; }
+.ua-actions .btn { padding: 6px 10px; font-size: 12px; }
+.ua-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 18px; }
+.ua-hero { position: relative; overflow: hidden; display: flex; align-items: center; gap: 20px; padding: 22px 26px; margin-bottom: 18px; background: var(--sun-soft); border: var(--line) solid var(--ink); border-radius: var(--radius); box-shadow: var(--shadow); }
+.ua-hero h1 { font-size: 26px; margin-bottom: 6px; }
+.ua-hero p { margin: 0; color: var(--ink-soft); font-weight: 600; }
+.ua-hero .mascot { width: 80px; height: 80px; flex: none; }
+.ua-hero .sticker { position: absolute; top: 14px; right: 22px; }
+.ua-note { margin-top: 14px; padding: 12px 14px; font-size: 13px; font-weight: 600; background: var(--grape-soft); border: 2.5px solid var(--ink); border-radius: var(--radius-sm); }
+.ua-empty { padding: 40px; text-align: center; color: var(--ink-soft); font-weight: 700; }
+.ua-modal-mask { position: fixed; inset: 0; z-index: 50; background: rgba(34, 42, 77, .45); display: grid; place-items: center; padding: 18px; }
+.ua-modal { width: 100%; max-width: 480px; max-height: 86vh; overflow: auto; padding: 24px; background: var(--paper); border: var(--line) solid var(--ink); border-radius: var(--radius); box-shadow: var(--shadow); }
+.ua-modal h3 { font-size: 20px; }
+.ua-modal-foot { display: flex; gap: 10px; justify-content: flex-end; margin-top: 18px; }
+/* 教材可见学员授权：勾选列表 */
+.uv-check-list { margin-top: 12px; max-height: 44vh; overflow-y: auto; border: 2.5px solid var(--ink); border-radius: var(--radius-sm); background: var(--paper); }
+.uv-check-row { display: flex; align-items: center; gap: 8px; padding: 10px 12px; cursor: pointer; font-weight: 700; border-bottom: 1.5px dashed var(--ink-faint, #c9c4b8); }
+.uv-check-row:last-child { border-bottom: 0; }
+.uv-check-row input { width: 18px; height: 18px; cursor: pointer; accent-color: var(--grape, #7a5cc6); }
+.uv-check-row:hover { background: var(--grape-soft, #f0eafd); }
+
+/* 管理员二次验证：密钥与恢复码 */
+.console-login-card .totp-setup { margin-bottom: 14px; padding: 14px; background: var(--sky-soft, #e3f6ff); border: 2.5px solid var(--ink); border-radius: var(--radius-sm); }
+.console-login-card .totp-setup b { display: block; margin-bottom: 6px; font-size: 15px; }
+.console-login-card .totp-setup .small { font-size: 13px; line-height: 1.5; }
+/* 绑定二维码：白纸贴纸 + 轻微旋转，保持贴纸手感且始终高对比可扫 */
+.totp-setup-qr { display: flex; flex-direction: column; align-items: center; }
+.qr-box { display: flex; flex-direction: column; align-items: center; gap: 8px; margin: 10px 0 12px; }
+.qr-paper { display: grid; place-items: center; padding: 10px; background: var(--paper); border: 3px solid var(--ink); border-radius: 16px; box-shadow: 4px 4px 0 var(--grape, #a98bff); transform: rotate(-1.5deg); }
+.qr-paper .qr-svg { display: block; width: min(212px, 58vw); height: auto; }
+.qr-hint { font-size: 12px; font-weight: 700; color: var(--ink-soft); }
+.totp-secret { margin: 10px 0; padding: 10px 12px; font-family: var(--mono, monospace); font-size: 17px; font-weight: 700; letter-spacing: 2px; text-align: center; word-break: break-all; background: var(--paper); border: 2px dashed var(--ink); border-radius: var(--radius-sm); }
+.totp-codes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.totp-codes code { padding: 6px 10px; font-family: var(--mono, monospace); font-size: 15px; font-weight: 700; background: var(--sun-soft, #fff3c4); border: 2px solid var(--ink); border-radius: 8px; }
+.console-login-actions .btn + .btn { margin-top: 8px; width: 100%; }
+.totp-recovery-banner { margin-bottom: 18px; padding: 18px 20px; background: var(--sun-soft, #fff3c4); }
+.totp-recovery-banner b { font-size: 16px; }
+.totp-recovery-banner .btn { margin-top: 12px; }
+
+@media (max-width: 720px) {
+  .console-top-inner { gap: 10px; }
+  .console-nav { order: 3; width: 100%; }
+  .ua-hero { padding: 18px; gap: 12px; }
+  .ua-hero .mascot { width: 60px; height: 60px; }
+  .ua-hero h1 { font-size: 21px; }
+  .ua-hero .sticker { position: static; margin-top: 8px; }
+}
+
+/* 邮件管理：配置状态网格 */
+.mail-status-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px 20px; }
+.mail-status-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 9px 12px; border: 2px solid var(--line); border-radius: 14px; background: #fff; }
+.mail-status-key { color: var(--muted, #6b6f8a); font-size: 13px; white-space: nowrap; }
+.mail-status-val { font-weight: 700; font-size: 14px; text-align: right; word-break: break-all; }
+
+/* 邮件管理：SMTP 配置编辑表单 */
+.mail-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px; }
+.mail-form-item { display: flex; flex-direction: column; gap: 6px; }
+.mail-form-item.span-2 { grid-column: 1 / -1; }
+.mail-form-item label { font-size: 13px; font-weight: 700; color: var(--ink, #2b2d4a); }
+.mail-form-item .input { width: 100%; }
+.mail-form-check { display: flex; align-items: center; gap: 8px; margin-top: 14px; font-size: 13px; color: var(--muted, #6b6f8a); }
+.mail-form-check input { width: 16px; height: 16px; accent-color: var(--primary, #ff6b8a); }
+@media (max-width: 640px) { .mail-form-grid { grid-template-columns: 1fr; } .mail-form-item.span-2 { grid-column: auto; } }
+
+/* 学员行为可视化 */
+.activity-summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin: 14px 0; }
+.activity-stat { display: flex; flex-direction: column; gap: 3px; padding: 12px 14px; }
+.activity-stat b { font-size: 20px; }
+.activity-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin: 8px 0 12px; }
+.activity-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+.activity-days { display: flex; gap: 6px; }
+.activity-days .chip { cursor: pointer; }
+.activity-chart { width: 100%; height: auto; background: var(--paper, #fff); border: 1px solid var(--edge, #e6e8f0); border-radius: 16px; padding: 12px; }
+.chart-label { font-size: 11px; fill: var(--muted, #6b6f8a); }
+.chart-value { font-size: 12px; fill: var(--ink, #2b2d4a); font-weight: 700; }
+.chart-axis { stroke: var(--edge, #e6e8f0); stroke-width: 1; }

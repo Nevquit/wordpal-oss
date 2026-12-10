@@ -1,0 +1,39 @@
+# WorkBuddy 项目数据（非代码，不入库）
+.workbuddy/
+
+# 教材/教案数据与本地素材（开源仓库只保留代码）
+data/
+七上教材_空白模板.json
+tmp-wikt/
+promo-images/
+
+# 依赖与构建产物
+node_modules/
+data/audio/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 系统/编辑器文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# 本地环境与密钥
+.env
+.env.local
+*.log
+
+# 本地试用数据库（SQLite 文件库）
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.db.bak-*
+*.sqlite3

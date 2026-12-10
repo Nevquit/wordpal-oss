@@ -1,0 +1,170 @@
+/* 青玉主题令牌：暖白底 + 青玉绿 + 细边柔阴影，按设计稿 1:1 填值。 */
+html[data-theme="jade"] {
+  --ink: #1F2D2A;
+  --ink-soft: #5A6B66;
+  --cream: #F7FAF8;
+  --paper: #FFFFFF;
+  /* 参考稿 wordpal_redesign.html 的品牌令牌 */
+  --brand: #4FB89E;
+  --brand-deep: #3A9C85;
+  --brand-soft: #E8F5F0;
+  --mint: #4FB89E;
+  --mint-soft: #E8F5F0;
+  --coral: #F2A9A0;
+  --coral-soft: #FCEEEC;
+  --sun: #3E9C86;
+  --sun-soft: #E8F5F0;
+  --sky: #3B82C4;
+  --sky-soft: #E9F1FB;
+  --grape: #8E7BC0;
+  --grape-soft: #EFEBFA;
+  --jade: #3E9C86;
+  --jade-soft: #E8F5F0;
+  --white: #FFFFFF;
+  --edge: #E7EEEB;
+  --mint-bright: #43C5A8;
+  --dict-underline: #9CCDBB; /* 默写柳叶下划线：柔和青绿（静态图确认） */
+  --success-text: #1F8F6A;
+  --success-deep: #1A7A58;
+  --danger-text: #B0414F;
+  --warn-text: #B45309;
+  --shade-12: rgba(31, 45, 42, .06);
+  --shade-14: rgba(31, 45, 42, .07);
+  --shade-16: rgba(31, 45, 42, .08);
+  --shade-18: rgba(31, 45, 42, .09);
+  --shade-48: rgba(31, 45, 42, .18);
+  --dot-color: transparent;
+  --white-25: rgba(255, 255, 255, .5);
+  --white-36: rgba(255, 255, 255, .55);
+  --white-60: rgba(255, 255, 255, .85);
+  --white-95: rgba(255, 255, 255, .92);
+  --white-98: rgba(255, 255, 255, .96);
+  --line: 1px;
+  --line-sm: 1px;
+  --line-xs: 1px;
+  --line-hair: 1px;
+  --line-lg: 1px;
+  --shadow: 0 10px 30px rgba(31, 45, 42, .08);
+  --shadow-sm: 0 2px 8px rgba(31, 45, 42, .06);
+  --shadow-xs: 0 2px 6px rgba(31, 45, 42, .05);
+  --shadow-md: 0 6px 16px rgba(31, 45, 42, .08);
+  --shadow-lg: 0 24px 70px rgba(31, 45, 42, .14);
+  --shadow-xl: 0 24px 70px rgba(31, 45, 42, .16);
+  --shadow-drag: 0 18px 50px rgba(31, 45, 42, .14);
+  --shadow-left: 0 -2px 10px rgba(31, 45, 42, .06);
+  --shadow-soft: 0 2px 8px rgba(31, 45, 42, .06);
+  --shadow-none: 0 0 0 transparent;
+  --focus-ring: 0 0 0 3px var(--jade-soft);
+  --shadow-md-coral: 0 4px 14px rgba(242, 169, 160, .35);
+  --muted: #9AA8A3;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  --weight-heavy: 600;
+  --weight-bold: 600;
+  --weight-medium: 500;
+  --weight-normal: 400;
+  --weight-light: 400;
+  --radius: 18px;
+  --radius-sm: 12px;
+  --radius-md: 12px;
+  --radius-xs: 10px;
+  --radius-lg: 20px;
+  --radius-xl: 22px;
+  --sticker-rotate: 0deg;
+  --font-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  /* 单词背诵：读音分块六色循环，字母块与对应音标块同色（青玉主题值） */
+  --syl-1-bg: #F5EEDC; --syl-1-fg: #75611F;
+  --syl-2-bg: #E7F0FA; --syl-2-fg: #2C608C;
+  --syl-3-bg: #E4F3ED; --syl-3-fg: #1F7A60;
+  --syl-4-bg: #EEEAF9; --syl-4-fg: #5B4C93;
+  --syl-5-bg: #FAEBE8; --syl-5-fg: #9B4B45;
+  --syl-6-bg: #EEF3F0; --syl-6-fg: #354A44;
+  --body-bg: #F7FAF8; /* 干净纯色背景（静态图确认，去掉渐变与纹理） */
+  --dot-bg: none;
+  --dot-size: 26px;
+  --dot-opacity: 0;
+  --progress-bg: linear-gradient(90deg, var(--mint), var(--sky));
+  --bar-bg: linear-gradient(180deg, var(--mint), var(--sky));
+  --ring-bg: conic-gradient(var(--mint) var(--pct), var(--jade-soft) 0);
+}
+html[data-theme="jade"] body::before { display: none; }
+html[data-theme="jade"] .sidebar { background: #F5F8F5; }
+html[data-theme="jade"] .side-link.active,
+html[data-theme="jade"] .tab.active,
+html[data-theme="jade"] .bottom-nav a.active { background: var(--jade-soft); color: var(--jade); box-shadow: none; }
+html[data-theme="jade"] .btn-primary,
+html[data-theme="jade"] .btn-success { background: var(--jade); color: var(--white); }
+html[data-theme="jade"] .mascot-svg-classic { display: none; }
+html[data-theme="jade"] .mascot-svg-jade { display: block; }
+
+/* ---------- 默写输入区：按 katong/wordpal_redesign.html 还原 ---------- */
+/* 大字号居中输入 + 渐变下划线，聚焦时由 .4 展开到 1；保留逐词判分颜色。 */
+/* 行距拉大：工具栏绝对定位左上角，书写区与顶部拉开（静态图确认）。 */
+html[data-theme="jade"] .dict-writing { max-width: 560px; margin: 74px auto 8px; justify-content: center; min-height: 76px; }
+/* 每个词槽一条独立输入线：句子默写按词拆成多条，允许换行避免长句挤在一行溢出。 */
+/* 换行布局：显式声明 row-gap / column-gap，绝不再用 gap 简写覆盖行距。
+ * 之前 row-gap:14px 后又 gap:4px，简写把行距压回 4px，多行柳叶下划线叠成毛刷。 */
+html[data-theme="jade"] .dict-lines {
+  position: relative; justify-content: center; align-items: flex-end;
+  flex-wrap: wrap; row-gap: 20px; column-gap: 12px; min-height: 60px; width: 100%; padding-bottom: 10px;
+}
+html[data-theme="jade"] .dict-word { font-size: 46px; font-weight: 700; letter-spacing: 5px; line-height: 1.3; }
+html[data-theme="jade"] .dict-line {
+  height: auto; min-width: 3.2rem; opacity: 1; border: none; border-radius: 2px;
+  background: transparent; padding: 0 6px; display: inline-flex; align-items: flex-end; font-size: 46px;
+}
+html[data-theme="jade"] .dict-slot { padding: 0; }
+html[data-theme="jade"] .dict-slot.dict-gap { margin-left: 34px; }
+html[data-theme="jade"] .dict-line.correct { background: var(--mint-soft); border-radius: 8px; }
+html[data-theme="jade"] .dict-line.wrong { background: var(--coral-soft); border-radius: 8px; }
+html[data-theme="jade"] .dict-line.correct .dict-word,
+html[data-theme="jade"] .dict-line.wrong .dict-word { color: var(--ink); }
+/* 中文词条：顶部留白给左上角工具栏，字号加大。 */
+html[data-theme="jade"] .dict-prompt { font-size: 46px; font-weight: 700; letter-spacing: .5px; line-height: 1.35; margin-top: 74px; }
+html[data-theme="jade"] .prompt-label { color: var(--ink-soft); font-weight: 600; }
+/* 播放键还原参考稿的圆形悬浮按钮 */
+html[data-theme="jade"] .tool-row { gap: 14px; margin-top: 10px; }
+html[data-theme="jade"] .tool-row .btn-primary {
+  width: 54px; height: 54px; padding: 0; border-radius: 50%; font-size: 0;
+  border: none; background: var(--white); color: var(--brand-deep);
+  box-shadow: var(--shadow-md); transition: transform .2s ease, box-shadow .2s ease;
+}
+html[data-theme="jade"] .tool-row .btn-primary:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+html[data-theme="jade"] .tool-row .btn-primary svg { width: 20px; height: 20px; }
+html[data-theme="jade"] .tool-row .btn-soft { border-radius: 999px; padding: 9px 18px; background: var(--white); border-color: var(--edge); color: var(--ink-soft); }
+
+/* ---------- 沉浸式默写：去白框卡片与键盘，融入青玉背景 ---------- */
+html[data-theme="jade"] .dict-card,
+html[data-theme="jade"] .question-card.dict-card {
+  background: transparent; border: none; box-shadow: none; padding: 10px 0;
+}
+html[data-theme="jade"] .virtual-keyboard {
+  background: transparent; border: none; box-shadow: none; padding: 10px 0 24px;
+  margin-top: 64px; /* 键盘靠下：与默写卡片拉开距离（静态图确认） */
+}
+/* 按键统一尺寸（参考稿 52px 见方），功能键 84px，空格弹性填充，整行不换行。 */
+html[data-theme="jade"] .vk-row { flex-wrap: nowrap; gap: 8px; }
+html[data-theme="jade"] .vk-key {
+  min-width: 52px; width: 52px; height: 52px; padding: 0; border-radius: 12px;
+  font-size: 17px; font-weight: 700; background: var(--white); border: 1px solid var(--edge);
+  box-shadow: var(--shadow-sm); color: var(--ink-soft);
+}
+html[data-theme="jade"] .vk-key:hover { background: var(--brand-soft); color: var(--brand-deep); }
+/* 按下反馈：必须写在 hover 之后（同权重后定义优先），否则悬停态会盖掉按下效果。
+ * 青玉的 .vk-key 常态样式权重高于共享层 .vk-key:active，故这里用同权重主题选择器覆盖。 */
+html[data-theme="jade"] .vk-key:active,
+html[data-theme="jade"] .vk-key.vk-pressed {
+  transform: translate(2px, 2px); box-shadow: none;
+  background: var(--brand-deep); color: var(--white);
+}
+html[data-theme="jade"] .vk-wide { min-width: 84px; width: 84px; font-size: 13px; }
+html[data-theme="jade"] .vk-space { flex: 1; min-width: 84px; width: auto; max-width: 280px; }
+html[data-theme="jade"] .vk-submit { min-width: 120px; width: 120px; background: var(--brand); color: var(--white); border-color: var(--brand); }
+/* 键盘收起：容器隐藏，仅留一个悬浮开关按钮唤起。 */
+html[data-theme="jade"] .virtual-keyboard.kbd-hidden { display: none; }
+html[data-theme="jade"] .kbd-toggle {
+  position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); z-index: 30;
+  padding: 9px 20px; border-radius: 999px; border: 1px solid var(--edge);
+  background: var(--white); color: var(--ink-soft); box-shadow: var(--shadow-md);
+  font-size: 13px; cursor: pointer; transition: color .2s ease, border-color .2s ease;
+}
+html[data-theme="jade"] .kbd-toggle:hover { color: var(--brand-deep); border-color: var(--brand); }

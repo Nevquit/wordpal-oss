@@ -1,0 +1,111 @@
+/* 经典主题令牌：奶油底 + 多巴胺 + 粗描边贴纸感。值与重构前完全一致。 */
+:root,
+html[data-theme="classic"] {
+  --ink: #222a4d;
+  --ink-soft: #5d668a;
+  --cream: #fff9ef;
+  --paper: #ffffff;
+  --mint: #35d6a4;
+  --mint-soft: #ddf8ee;
+  --coral: #ff6b7a;
+  --coral-soft: #ffe4e7;
+  --sun: #ffc93c;
+  --sun-soft: #fff2cb;
+  --sky: #49b9f5;
+  --sky-soft: #dcf1ff;
+  --grape: #a98bff;
+  --grape-soft: #ece5ff;
+  --jade: #35d6a4;
+  --jade-soft: #ddf8ee;
+  /* 品牌令牌：共享层 .kbd-toggle:hover / .rate-opt.on / .msg-item.unread 会用到，
+     两套主题都必须定义，否则经典主题下这些状态色静默失效（主题解耦）。 */
+  --brand: var(--mint);
+  --brand-deep: var(--success-deep);
+  --brand-soft: var(--mint-soft);
+  --dict-underline: var(--mint); /* 默写柳叶下划线：经典主题用品牌薄荷绿 */
+  --white: #fff;
+  --edge: var(--ink);
+  --mint-bright: #52e2b6;
+  --success-text: #12996b;
+  --success-deep: #107452;
+  --danger-text: #b33142;
+  --warn-text: #c2410c;
+  --shade-12: rgba(34, 42, 77, .12);
+  --shade-14: rgba(34, 42, 77, .14);
+  --shade-16: rgba(34, 42, 77, .16);
+  --shade-18: rgba(34, 42, 77, .18);
+  --shade-48: rgba(34, 42, 77, .48);
+  --dot-color: rgba(34, 42, 77, .13);
+  --white-25: rgba(255, 255, 255, .25);
+  --white-36: rgba(255, 255, 255, .36);
+  --white-60: rgba(255, 255, 255, .6);
+  --white-95: rgba(255, 255, 255, .95);
+  --white-98: rgba(255, 255, 255, .98);
+  --line: 3px;
+  --line-sm: 2.5px;
+  --line-xs: 2px;
+  --line-hair: 1.5px;
+  --line-lg: 4px;
+  --shadow: 6px 6px 0 var(--ink);
+  --shadow-sm: 3px 3px 0 var(--ink);
+  --shadow-xs: 2px 2px 0 var(--ink);
+  --shadow-md: 4px 4px 0 var(--ink);
+  --shadow-lg: 8px 8px 0 var(--ink);
+  --shadow-xl: 9px 9px 0 var(--ink);
+  --shadow-drag: 7px 10px 0 var(--ink);
+  --shadow-left: -3px 3px 0 var(--ink);
+  --shadow-soft: 2px 2px 0 rgba(34, 42, 77, .18);
+  --shadow-none: 0 0 0 var(--ink);
+  --focus-ring: 0 0 0 4px var(--sun-soft), 2px 2px 0 var(--ink);
+  --shadow-md-coral: 4px 4px 0 var(--coral);
+  --muted: var(--sun-soft);
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  --weight-heavy: 900;
+  --weight-bold: 800;
+  --weight-medium: 700;
+  --weight-normal: 600;
+  --weight-light: 400;
+  --radius: 26px;
+  --radius-sm: 18px;
+  --radius-md: 16px;
+  --radius-xs: 14px;
+  --radius-lg: 24px;
+  --radius-xl: 30px;
+  --sticker-rotate: -5deg;
+  --font-ui: "Arial Rounded MT Bold", "Nunito", "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  /* 单词背诵：读音分块六色循环，字母块与对应音标块同色（经典主题值） */
+  --syl-1-bg: #fff2cb; --syl-1-fg: #7a5310;
+  --syl-2-bg: #dcf1ff; --syl-2-fg: #145b84;
+  --syl-3-bg: #ddf8ee; --syl-3-fg: #0f6b4f;
+  --syl-4-bg: #ece5ff; --syl-4-fg: #5b3fa0;
+  --syl-5-bg: #ffe4e7; --syl-5-fg: #a12b3b;
+  --syl-6-bg: #fff9ef; --syl-6-fg: #222a4d;
+  --body-bg:
+    radial-gradient(circle at 8% 10%, rgba(73, 185, 245, .20) 0 90px, transparent 100px),
+    radial-gradient(circle at 94% 6%, rgba(255, 201, 60, .24) 0 110px, transparent 120px),
+    radial-gradient(circle at 92% 82%, rgba(255, 107, 122, .16) 0 120px, transparent 132px),
+    radial-gradient(circle at 4% 88%, rgba(53, 214, 164, .18) 0 100px, transparent 112px);
+  --dot-bg: radial-gradient(var(--dot-color) 1.4px, transparent 1.4px);
+  --dot-size: 26px;
+  --dot-opacity: .5;
+  --progress-bg: repeating-linear-gradient(45deg, rgba(255,255,255,.36) 0 8px, transparent 8px 16px), linear-gradient(90deg, var(--mint), var(--sky));
+  --bar-bg: repeating-linear-gradient(45deg, rgba(255,255,255,.25) 0 7px, transparent 7px 14px), linear-gradient(180deg, var(--grape), var(--sky));
+  --ring-bg: conic-gradient(var(--mint) var(--pct), var(--sun-soft) 0);
+}
+html[data-theme="classic"] body::before { opacity: var(--dot-opacity); }
+
+/* ---------- 默写键盘布局借鉴（参考 youhua 优化稿，保留按词分线输入） ---------- */
+/* 大按键 56px + 大圆角 14px，键距更舒展；卡片内边距更宽松。 */
+html[data-theme="classic"] .virtual-keyboard { padding: 20px; margin-top: 18px; }
+html[data-theme="classic"] .vk-head { margin-bottom: 16px; }
+html[data-theme="classic"] .vk-row { flex-wrap: nowrap; gap: 9px; margin-bottom: 9px; }
+html[data-theme="classic"] .vk-key {
+  height: 56px; min-width: 56px; border-radius: 14px; font-size: 18px;
+}
+html[data-theme="classic"] .vk-wide { min-width: 78px; font-size: 14px; }
+html[data-theme="classic"] .vk-space { flex: 1; }
+html[data-theme="classic"] .vk-submit { min-width: 120px; }
+
+/* 主题专属 mascot 显隐：青玉 mascot 在经典主题下隐藏（从共享层下沉）。 */
+html[data-theme="classic"] .mascot-svg-jade { display: none; }
+html:not([data-theme]) .mascot-svg-jade { display: none; }

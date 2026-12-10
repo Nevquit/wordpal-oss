@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>历史知识库 · 词伴 WordPal</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --paper:#eee9df; --paper-2:#faf7f1; --card:#fffdfa;
+  --ink:#26221c; --ink-soft:#665e51; --ink-faint:#9d9486;
+  --cinnabar:#a6462c; --cinnabar-dark:#7d3220;
+  --bronze:#a6772f; --bronze-soft:#ddc38a; --teal:#0f766e;
+  --line:#e4dccb; --line-strong:#d4c7ae;
+  --shadow:0 14px 34px -16px rgba(58,44,24,.35); --radius:16px;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);line-height:1.8;-webkit-font-smoothing:antialiased;
+  background:radial-gradient(circle at 14% 10%,rgba(166,119,47,.08),transparent 40%),
+    radial-gradient(circle at 86% 22%,rgba(166,70,44,.05),transparent 38%),var(--paper);
+  min-height:100vh}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+
+/* 顶部条 */
+.topbar{position:sticky;top:0;z-index:20;background:rgba(250,247,241,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand .seal{width:38px;height:38px;border-radius:8px;display:grid;place-items:center;
+  background:linear-gradient(160deg,#b05337,#7d3220);color:#f9eee0;font-family:var(--serif);
+  font-weight:700;font-size:18px;box-shadow:0 6px 16px -6px rgba(125,50,32,.7)}
+.brand b{font-family:var(--serif);font-size:1.05rem;letter-spacing:.06em}
+.brand small{color:var(--ink-faint);font-weight:400;margin-left:6px}
+.back-link{color:var(--teal);text-decoration:none;font-size:.9rem;font-weight:600;
+  padding:8px 14px;border:1px solid var(--line-strong);border-radius:999px;background:var(--card)}
+.back-link:hover{color:var(--cinnabar);border-color:var(--cinnabar)}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;color:#eee9df;text-align:center;padding:60px 0 52px;
+  background:radial-gradient(circle at 18% 12%,rgba(221,195,138,.2),transparent 46%),
+    radial-gradient(circle at 82% 26%,rgba(166,70,44,.2),transparent 42%),
+    linear-gradient(160deg,#26221c,#1c1915 58%,#2a1d15)}
+.hero::before{content:"史";position:absolute;font-family:var(--serif);font-size:clamp(200px,38vw,420px);
+  font-weight:700;color:rgba(221,195,138,.055);right:-2%;top:50%;transform:translateY(-50%);
+  line-height:1;pointer-events:none;user-select:none}
+.hero .inner{position:relative;z-index:2}
+.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(2.2rem,6vw,3.6rem);
+  letter-spacing:.12em;line-height:1.1;margin-bottom:.3em;
+  background:linear-gradient(180deg,#f8eeda,#ddc38a 55%,#a6772f);
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{font-family:var(--serif);font-size:1.05rem;letter-spacing:.34em;color:#ddc38a;margin-bottom:14px;text-indent:.34em}
+.hero .meta{font-size:.86rem;letter-spacing:.14em;color:rgba(238,233,223,.62)}
+
+/* 书架 */
+.shelf{padding:52px 0 30px}
+.shelf-head{display:flex;align-items:baseline;gap:12px;margin-bottom:22px}
+.shelf-head h2{font-family:var(--serif);font-size:1.5rem;font-weight:800;letter-spacing:.05em}
+.shelf-head span{font-size:.82rem;color:var(--ink-faint)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+.book{position:relative;display:block;text-decoration:none;color:inherit;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px 22px;
+  box-shadow:var(--shadow);transition:transform .2s ease,border-color .2s ease;overflow:hidden}
+.book:hover{transform:translateY(-4px);border-color:var(--bronze)}
+.book::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;
+  background:linear-gradient(180deg,var(--bronze),var(--cinnabar))}
+.book .tag{display:inline-block;font-size:.72rem;letter-spacing:.1em;color:var(--cinnabar);
+  border:1px solid rgba(166,70,44,.35);border-radius:999px;padding:2px 10px;margin-bottom:14px}
+.book h3{font-family:var(--serif);font-size:1.3rem;font-weight:800;margin-bottom:8px;line-height:1.35}
+.book p{font-size:.86rem;color:var(--ink-soft);margin-bottom:16px;min-height:2.9em}
+.book .go{display:inline-flex;align-items:center;gap:6px;font-size:.84rem;font-weight:700;color:var(--teal)}
+.book .go::after{content:"→";transition:transform .2s ease}
+.book:hover .go::after{transform:translateX(4px)}
+.book.soon{opacity:.72;cursor:default}
+.book.soon:hover{transform:none;border-color:var(--line)}
+.book.soon .go{color:var(--ink-faint)}
+.book.soon .go::after{content:"·"}
+
+/* 说明 */
+.tip{margin:34px 0 10px;padding:18px 20px;border:1px dashed var(--line-strong);border-radius:12px;
+  background:rgba(255,253,250,.6);font-size:.86rem;color:var(--ink-soft)}
+.tip b{color:var(--cinnabar);font-family:var(--serif)}
+.tip code{background:rgba(166,119,47,.1);padding:1px 5px;border-radius:4px;font-size:.9em}
+
+footer{padding:40px 0 56px;text-align:center;color:var(--ink-faint);font-size:.82rem}
+footer .f-seal{font-family:var(--serif);letter-spacing:.2em;color:var(--bronze);margin-bottom:8px}
+
+@media (max-width:640px){
+  .hero{padding:44px 0 38px}
+  .shelf{padding:36px 0 20px}
+  .grid{grid-template-columns:1fr}
+  .brand small{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="/">
+    <span class="seal">史</span>
+    <b>历史知识库<small>词伴 · WordPal</small></b>
+  </a>
+  <a class="back-link" href="/">← 返回词伴</a>
+</div></header>
+
+<section class="hero"><div class="inner wrap">
+  <h1>历史知识库</h1>
+  <div class="sub">通史脉络 · 考点问答</div>
+  <div class="meta">七年级上册中国历史，按课整理、按专题归纳</div>
+</div></section>
+
+<main class="wrap">
+  <section class="shelf">
+    <div class="shelf-head">
+      <h2>知识点一览</h2>
+      <span>点击卡片进入学习，页面可直接打印为 A4</span>
+    </div>
+    <div class="grid">
+      <!-- 新增知识点：复制下面 .book 卡片，改标题/简介并把 href 指向新的 HTML 文件即可 -->
+      <a class="book" href="timeline.html">
+        <span class="tag">七上 · 通史脉络</span>
+        <h3>七年级上册历史时间轴</h3>
+        <p>从史前到三国两晋南北朝，按年份串起教材大事年表，标注对应课次。</p>
+        <span class="go">查看时间轴</span>
+      </a>
+      <a class="book" href="contents-notes.html">
+        <span class="tag">七上 · 单元导航</span>
+        <h3>七上历史目录笔记</h3>
+        <p>按单元梳理课时目录与页码，快速定位每一课的核心主题。</p>
+        <span class="go">查看目录</span>
+      </a>
+      <a class="book" href="lesson1-qa.html">
+        <span class="tag">七上 · 第1课</span>
+        <h3>第1课 问答合集</h3>
+        <p>远古人类与中华文明起源：课本核心问答、天津真题区模与原创预测题。</p>
+        <span class="go">开始练习</span>
+      </a>
+      <a class="book" href="lesson2-qa.html">
+        <span class="tag">七上 · 第2课</span>
+        <h3>第2课 问答合集</h3>
+        <p>原始农业与史前社会：按知识点归类，含课本问答、真题与预测题。</p>
+        <span class="go">开始练习</span>
+      </a>
+      <div class="book soon">
+        <span class="tag">更多内容</span>
+        <h3>更多年级与课次持续整理中</h3>
+        <p>后续将陆续补充其余课次、专题复习与年级资料，敬请期待。</p>
+        <span class="go">即将上线</span>
+      </div>
+    </div>
+    <div class="tip">
+      <b>扩展说明：</b>新增历史资料时，把 HTML 文件放进本目录，然后在上方
+      <code>.grid</code> 中复制一个 <code>.book</code> 卡片，将 <code>href</code> 指向新文件、
+      修改标题与简介即可。栏目首页会自动呈现，无需改动其它代码。
+      各资料页左下角有返回入口，打印时会自动隐藏，不影响 A4 版面。
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="f-seal">— 以史为鉴 · 知古鉴今 —</div>
+  <p>历史知识库 · 词伴 WordPal · 内容整理自学习资料，仅供复习参考。</p>
+</footer>
+
+</body>
+</html>

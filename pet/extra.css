@@ -1,0 +1,37 @@
+/* 宠物端专属视觉 */
+.pet-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
+.pet-points { display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; background: var(--sun); border: 2.5px solid var(--ink); border-radius: 999px; box-shadow: 2px 2px 0 var(--ink); font-weight: 900; }
+.pet-points .coin { width: 18px; height: 18px; border-radius: 50%; background: #fff2cb; border: 2px solid var(--ink); display: inline-block; }
+.pet-hero { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; padding: 24px; background: var(--mint-soft); border: var(--line) solid var(--ink); border-radius: var(--radius); box-shadow: var(--shadow); }
+.pet-stage { width: 190px; height: 190px; flex: none; display: grid; place-items: center; background: var(--paper); border: var(--line) solid var(--ink); border-radius: 50%; box-shadow: var(--shadow-sm); }
+.pet-stage svg { width: 160px; height: 160px; }
+.pet-info { flex: 1; min-width: 220px; }
+.pet-info h1 { font-size: 27px; margin-bottom: 4px; }
+.pet-tag { display: inline-block; padding: 3px 10px; font-size: 12px; font-weight: 900; background: var(--grape-soft); border: 2.5px solid var(--ink); border-radius: 999px; margin-bottom: 8px; }
+.pet-bars { display: grid; gap: 10px; margin: 14px 0; }
+.pet-bar-row { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 800; }
+.pet-bar-row span:first-child { width: 52px; }
+.pet-bar-row .progress { flex: 1; }
+.pet-quote { padding: 10px 14px; background: var(--paper); border: 2.5px solid var(--ink); border-radius: var(--radius-sm); font-weight: 800; margin-bottom: 12px; }
+.pet-tabs { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 12px; }
+.pet-tabs .chip { cursor: pointer; }
+.shop-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
+.shop-item { padding: 14px; background: var(--paper); border: 2.5px solid var(--ink); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 8px; }
+.shop-item .thumb { height: 86px; display: grid; place-items: center; background: var(--sun-soft); border: 2.5px solid var(--ink); border-radius: 14px; }
+.shop-item .thumb svg { width: 76px; height: 76px; }
+.shop-item b { font-size: 15px; }
+.shop-item small { color: var(--ink-soft); font-weight: 600; }
+.shop-item .row { margin-top: auto; }
+.price { font-weight: 900; color: var(--coral); }
+.ledger-row { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 2px dashed var(--ink-soft); font-size: 13px; font-weight: 700; }
+.ledger-row:last-child { border-bottom: 0; }
+.ledger-row .amount { margin-left: auto; font-weight: 900; }
+.ledger-row .amount.plus { color: #159b72; }
+.ledger-row .amount.minus { color: var(--coral); }
+.pet-empty { text-align: center; padding: 40px 20px; }
+@media (max-width: 720px) {
+  .pet-hero { padding: 18px; gap: 14px; }
+  .pet-stage { width: 140px; height: 140px; }
+  .pet-stage svg { width: 120px; height: 120px; }
+  .pet-info h1 { font-size: 22px; }
+}
