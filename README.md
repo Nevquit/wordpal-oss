@@ -157,4 +157,12 @@ cd backend && python -m pytest
 - **测试先行**：每个功能配独立单测，提交前必须跑通相关测试。
 - **数据不入库**：仓库只保留代码与模板，真实教材数据由使用者自行导入。
 
-发布前请确认仓库许可证与第三方资源授权；本仓库当前未附 `LICENSE` 文件。
+---
+
+## License
+
+本项目使用 **Apache License 2.0**，详见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
+
+Copyright (c) 2026 Nevquit and WordPal contributors.
+
+Apache License 不授予使用 WordPal 名称、商标或产品名进行背书与宣传的权利。

@@ -1,0 +1,14 @@
+WordPal OSS
+Copyright 2026 Nevquit and WordPal contributors
+
+This product is licensed under the Apache License, Version 2.0.
+See the LICENSE file for the full license text.
+
+The repository contains a CET4 vocabulary template at
+templates/cet4-vocabulary-template.json. It is provided solely as an
+example of the textbook import format. Real textbook data is not
+included and must be imported by the user through the admin console.
+
+WordPal is a product name. The Apache License does not grant permission
+to use the WordPal name, trademarks, or product names for endorsement
+or promotion without prior written permission.
